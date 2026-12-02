@@ -31,7 +31,7 @@
         "formats": [
             {
                 "api": "",
-                "link": "https://bdix.ottking.top:8082/Sami-TV/video.m3u8?token=Sami-TV",
+                "link": "https://bdix.ottking.top:8082/Sami-TV-Web/index.m3u8",
                 "logo": "",
                 "title": "SAMI TV",
                 "type": "0"
@@ -256,18 +256,8 @@
         "adsLimit": "0",
         "publish": "1",
         "formats": [
-            {
-                "api": "",
-                "link": "https://app.ncare.live/live-orgin/globaltv.stream/playlist.m3u8",
-                "title": "SERVER 1",
-                "type": "0"
-            },
-            {
-                "api": "",
-                "link": "http://kst.moonplex.net:8080/CH7/index.m3u8",
-                "title": "server 2",
-                "type": "5"
-            }
+            "SERVER 1",
+            "server 2"
         ],
         "formatsNew": [
             {
@@ -739,6 +729,23 @@
             },
             {
                 "title": "Server 3",
+                "logo": ""
+            }
+        ]
+    },
+    {
+        "id": "244",
+        "title": "Nagorik TV",
+        "image": "https://yt3.googleusercontent.com/QNeB2KVEvFo1nohp5C6zFva6y2kl8zstDcps2swYmiEKcTQCWUENCJWYUJ24_6ASbG9OkPUjSMQ=s900-c-k-c0x00ffffff-no-rj",
+        "cat": "Bangla",
+        "adsLimit": "0",
+        "publish": "1",
+        "formats": [
+            "Nagorik TV"
+        ],
+        "formatsNew": [
+            {
+                "title": "Nagorik TV",
                 "logo": ""
             }
         ]
