@@ -256,8 +256,18 @@
         "adsLimit": "0",
         "publish": "1",
         "formats": [
-            "SERVER 1",
-            "server 2"
+            {
+                "api": "",
+                "link": "https://app.ncare.live/live-orgin/globaltv.stream/playlist.m3u8",
+                "title": "SERVER 1",
+                "type": "0"
+            },
+            {
+                "api": "",
+                "link": "http://kst.moonplex.net:8080/CH7/index.m3u8",
+                "title": "server 2",
+                "type": "5"
+            }
         ],
         "formatsNew": [
             {
@@ -741,7 +751,13 @@
         "adsLimit": "0",
         "publish": "1",
         "formats": [
-            "Nagorik TV"
+            {
+                "api": "",
+                "link": "https://box.bbaria.net:8083/Nagorik_TV/video.m3u8",
+                "logo": "",
+                "title": "Nagorik TV",
+                "type": "0"
+            }
         ],
         "formatsNew": [
             {
