@@ -1,6 +1,90 @@
 [
     {
         "teamA": {
+            "name": "Man Utd",
+            "logo": "https://img.sofascore.com/api/v1/team/35/image"
+        },
+        "teamB": {
+            "name": "Coventry",
+            "logo": "https://img.sofascore.com/api/v1/team/11/image"
+        },
+        "visible": true,
+        "priority": 1,
+        "date": "05/12/2026",
+        "time": "16:35:00",
+        "category": "Football",
+        "eventName": "Premier League",
+        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "streams": [
+            {
+                "name": "PEACOCK ENG FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/imrqqctlqg/out/v1/a98ed68176e84953a0b557ad1da293a8/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "821d9f67965b36b2cdd155b93a437aa5:dd691eaa2303c32645f49233fec00fdc",
+                "tag": "CRICFY_SPORTZX_V1:50125:2bf7612cd08f4c1a0e7b49e6"
+            },
+            {
+                "name": "FUBO SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gdnzqqqr7f/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab",
+                "tag": "CRICFY_SPORTZX_V1:50125:079db5bb7d1bce481ab9fc0a"
+            },
+            {
+                "name": "PEACOCK TV HD",
+                "link": "https://chatgpt.hereisman.net/playlist/61852/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50125:63c1881a85f99d75f5e2894e"
+            },
+            {
+                "name": "Cricfy Live",
+                "link": "https://live.vivo155.com/live/hd-en-1-4558616.m3u8?txSecret=204430a592f01448da7db5be35990b1e&txTime=6B1451B2|Referer=https://player.on8on8.com/",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50125:73e99768d6e014fbd8ca936d"
+            },
+            {
+                "name": "beIN ARABIC HD",
+                "link": "https://y.kkkooora1.com/cdn/live3/master.m3u8|referer=https://26.shootinggames1.com/",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50125:1bbce621101f0b70880ab79f"
+            },
+            {
+                "name": "beIN ARABIC SD",
+                "link": "https://ppromaxsimo.publicvm.com/my/111/index.m3u8|referer=https://003blogssimo.blogspot.com/",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50125:eb863d42d5a63404d4b57988"
+            },
+            {
+                "name": "HD QUALITY",
+                "link": "https://live01-cn-ali.kdptepw.cn/live/57112606_tsc.m3u8",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50125:2ed24266cd762c22ca61f711"
+            },
+            {
+                "name": "HD QUALITY (CN)",
+                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558616_gqzm.m3u8?auth_key=1796491592-0-0-36d9ebfa8b04aa5d9eca39b0b83813c3&token=66ad6fec3a025b3e&device=4&platform=rrty",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50125:46dc01049dc1109ef8fe068a"
+            },
+            {
+                "name": "LOW QUALITY",
+                "link": "http://193.47.62.50/hls/ZZZZaaa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50125:ebaa9ff7f206d4df87b3127e"
+            }
+        ],
+        "end_date": "05/12/2026",
+        "end_time": "18:35:00"
+    },
+    {
+        "teamA": {
             "name": "Formula 1",
             "logo": "https://scdnmain.net/assets/tournament/40-c.png"
         },
@@ -11,9 +95,9 @@
         "visible": true,
         "priority": -1,
         "date": "05/12/2026",
-        "time": "10:30:00",
+        "time": "14:00:00",
         "category": "Motorsport",
-        "eventName": "Formula 1",
+        "eventName": "Formula 1 - ABU DHABI GRAND PRIX",
         "eventLogo": "https://scdnmain.net/assets/tournament/40-c.png",
         "streams": [
             {
@@ -21,56 +105,94 @@
                 "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "scheme": 0,
                 "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-                "tokenApi": null
+                "tag": "CRICFY_SPORTZX_V1:50002:f48d1ecb5a3af9efe63c3827"
             },
             {
-                "name": "FANCODE   FHD",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "FANCODE FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
                 "scheme": 0,
-                "api": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835",
-                "tokenApi": null
+                "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+                "tag": "CRICFY_SPORTZX_V1:50002:3c04bd852be4dbbfbeced6f4"
+            },
+            {
+                "name": "SKY SPORTS F1 DE",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2",
+                "tag": "CRICFY_SPORTZX_V1:50002:65a445baa29fda61adca4806"
             },
             {
                 "name": "SporTV BR FHD",
                 "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "scheme": 0,
                 "api": "902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3",
-                "tokenApi": null
+                "tag": "CRICFY_SPORTZX_V1:50002:ba37ebe27f75d3bb493f9d74"
             },
             {
-                "name": "SK SPORT F1 FHD",
-                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd",
-                "scheme": 0,
-                "api": "0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2",
-                "tokenApi": null
-            },
-            {
-                "name": "FANCODE SD",
-                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/eayjamsonn/out/v1/6c25cddab58043a6ace0ac64d97983f0/cenc-sd.mpd",
-                "scheme": 0,
-                "api": "5318e462b9e0677487cb87837f0bbdb1:4fa0fb973b95738306005f2e8591bf8e",
-                "tokenApi": null
-            },
-            {
-                "name": "CGPT LIVE",
-                "link": "https://chatgpt.hereisman.net/playlist/61383/load-playlist.m3u8?|referer=https://gooz.aapmains.net/",
+                "name": "Sky Sports F1 HD",
+                "link": "https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null
+                "tag": "CRICFY_SPORTZX_V1:50002:4979dba40cb65b0a061c0cc6"
             },
             {
-                "name": "SK sports F1",
+                "name": "SPORTSCAST FHD",
+                "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/448703e3-d900-4382-a1da-792a13e0e711/master.m3u8",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50002:b824aa9f0adf7e5566e10d86"
+            },
+            {
+                "name": "SKY MAIN EVENT FHD",
                 "link": "https://admin2.formaturamaxi.com.br/f1.m3u8",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null
+                "tag": "CRICFY_SPORTZX_V1:50002:04469f41bbdc3aad3b4cb775"
             },
             {
                 "name": "RUSSIA FEED",
-                "link": "https://bl.rutube.ru/livestream/d11d0145804d4321a677aacb62984de8/index.m3u8?s=k9d3abxTJHkJWs65bDRXjg&e=1791806247&scheme=https|user-agent=Mozilla",
+                "link": "https://bl.rutube.ru/livestream/f50eed0bbd9e06972da74c84e601d3d0/index.m3u8?s=RQZZrU-jzS-r8eiVJ8sPdw&e=1796567861&scheme=https|User-Agent=Mozilla",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null
+                "tag": "CRICFY_SPORTZX_V1:50002:90100151ca3f50712f404ff8"
+            },
+            {
+                "name": "LOW SERVER",
+                "link": "http://193.47.62.41/hls/H000AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50002:b255f4b8d2314bed354e7368"
+            },
+            {
+                "name": "SKY F1 Italia [IT]",
+                "link": "https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796052792_f~0_g~1_s~8eddbf91-def8-433a-ad7f-e55ba3018a14_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~0a1729f6faddf1050c35daa6c3de8407/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd",
+                "scheme": 0,
+                "api": "1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b",
+                "tag": "CRICFY_SPORTZX_V1:50002:209dc1b3db395c9639e5426e"
+            },
+            {
+                "name": "SKY SPORTS [FHD]",
+                "link": null,
+                "scheme": 0,
+                "api": null,
+                "tokenApi": {
+                    "url": null,
+                    "api": "https://taifood-blog.asia/embed/f1/2026/qatar/race",
+                    "type": "embed"
+                },
+                "tag": "CRICFY_SPORTZX_V1:50002:ac9c42d343621dfe2b44baab"
+            },
+            {
+                "name": "APPLE TV [FHD]",
+                "link": null,
+                "scheme": 0,
+                "api": null,
+                "tokenApi": {
+                    "url": null,
+                    "api": "https://taifood-blog.asia/embed/qatar-grand-prix---race-33000",
+                    "type": "embed"
+                },
+                "tag": "CRICFY_SPORTZX_V1:50002:6ed0e1e590a541b5e9c20aea"
             },
             {
                 "name": "DAZN ESPANOL [FHD]",
@@ -79,28 +201,10 @@
                 "api": null,
                 "tokenApi": {
                     "url": null,
-                    "api": "https://taifood-blog.asia/embed/united-states-grand-prix---race-30890",
-                    "type": "embed",
-                    "link_key": "playback_url",
-                    "default_string": "N8x7Y%m+6n",
-                    "request_type": "get",
-                    "request_body_type": "text",
-                    "ip_api": "https://api.ipify.org/"
-                }
-            },
-            {
-                "name": "SPORTSCAST FHD",
-                "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/354fdead-23a1-4f7c-a2c2-3bdf9657883b/master.m3u8",
-                "scheme": 0,
-                "api": null,
-                "tokenApi": null
-            },
-            {
-                "name": "Low",
-                "link": "http://193.47.62.50/hls/AAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-                "scheme": 0,
-                "api": null,
-                "tokenApi": null
+                    "api": "https://taifood-blog.asia/embed/qatar-grand-prix---race-33002",
+                    "type": "embed"
+                },
+                "tag": "CRICFY_SPORTZX_V1:50002:154ebb95d596ff2fbcb63c04"
             }
         ]
     },
@@ -367,79 +471,11 @@
     },
     {
         "teamA": {
-            "name": "WBBL",
-            "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image"
-        },
-        "teamB": {
-            "name": "WBBL",
-            "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image"
-        },
-        "visible": true,
-        "priority": -1,
-        "date": "05/12/2026",
-        "time": "08:20:00",
-        "category": "Cricket",
-        "eventName": "WBBL | Womens Big Bash League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image",
-        "streams": [
-            {
-                "name": "WILLOW FHD",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "ecae1f7bba739b93c481f5fd984d9fb6:15e45cfe8446d2f559e7213065dc6fc9",
-                "tokenApi": null
-            },
-            {
-                "name": "SKY CRICKET FHD",
-                "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-                "scheme": 0,
-                "api": null,
-                "tokenApi": null
-            },
-            {
-                "name": "WILLOW ALT",
-                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "ecae1f7bba739b93c481f5fd984d9fb6:15e45cfe8446d2f559e7213065dc6fc9",
-                "tokenApi": null
-            },
-            {
-                "name": "EUROSPORT FHD",
-                "link": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-                "scheme": 0,
-                "api": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
-                "tokenApi": null
-            },
-            {
-                "name": "TAPMAD FHD",
-                "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8?|referer=https://tapmad.com/&origin=https://tapmad.com",
-                "scheme": 0,
-                "api": null,
-                "tokenApi": null
-            },
-            {
-                "name": "TEN SPORTS - HD",
-                "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-                "scheme": 0,
-                "api": null,
-                "tokenApi": null
-            },
-            {
-                "name": "LOW QUALITY",
-                "link": "http://193.47.62.41/hls/R444.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-                "scheme": 0,
-                "api": null,
-                "tokenApi": null
-            }
-        ]
-    },
-    {
-        "teamA": {
-            "name": "ILT T20",
+            "name": "ILT20",
             "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
         },
         "teamB": {
-            "name": "ILT T20",
+            "name": "ILT20",
             "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10"
         },
         "visible": true,
@@ -452,74 +488,52 @@
         "streams": [
             {
                 "name": "WILLOW FHD",
-                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lqtrvhuixl/out/v1/29720bce6bb14162a3b11b1ebfa4c1d8/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gx7wb3pas6/out/v1/dbf0ba4bde3e4fe483ea8a0a00c7193d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "scheme": 0,
-                "api": "5c90a66c4c90b906cc6569b7d1518336:d8e4818fd86361f9590f7b253c550ae4",
-                "tokenApi": null
+                "api": "17de5c4a8fd7017e52973196ed075031:1049e3c18c18538025e783587bae0ec5",
+                "tag": "CRICFY_SPORTZX_V1:50033:500d1c2b5d032593c18289b5"
             },
             {
-                "name": "TNT SPORTS FHD",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "FANCODE FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
                 "scheme": 0,
-                "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-                "tokenApi": null
+                "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+                "tag": "CRICFY_SPORTZX_V1:50033:3c04bd852be4dbbfbeced6f4"
             },
             {
                 "name": "WILLOW ALT",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lqtrvhuixl/out/v1/29720bce6bb14162a3b11b1ebfa4c1d8/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gx7wb3pas6/out/v1/dbf0ba4bde3e4fe483ea8a0a00c7193d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "scheme": 0,
-                "api": "5c90a66c4c90b906cc6569b7d1518336:d8e4818fd86361f9590f7b253c550ae4",
-                "tokenApi": null
-            },
-            {
-                "name": "TEN SPORTS HD",
-                "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-                "scheme": 0,
-                "api": null,
-                "tokenApi": null
-            },
-            {
-                "name": "ZEE ZEST (IND)",
-                "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
-                "scheme": 0,
-                "api": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735",
-                "tokenApi": null
-            },
-            {
-                "name": "UNITE8 SPORTS (IND)",
-                "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
-                "scheme": 0,
-                "api": "bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060",
-                "tokenApi": null
+                "api": "17de5c4a8fd7017e52973196ed075031:1049e3c18c18538025e783587bae0ec5",
+                "tag": "CRICFY_SPORTZX_V1:50033:ba48b2987544e78ba2aac111"
             },
             {
                 "name": "UNITE8 HIN HD",
                 "link": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null
-            }
-        ]
-    },
-    {
-        "teamA": {
-            "name": "I. Adesanya",
-            "logo": "https://img.sofascore.com/api/v1/team/470041/image"
-        },
-        "teamB": {
-            "name": "S. Magomedov",
-            "logo": "https://img.sofascore.com/api/v1/team/494444/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "16:00:00",
-        "category": "Mixed Martial Arts",
-        "eventName": "UFC",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
-        "streams": [
+                "tag": "CRICFY_SPORTZX_V1:50033:e91109631288f45d59f08bee"
+            },
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "TEN SPORTS HD",
+                "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50033:49d4358348a1c20cdeb94f72"
+            },
+            {
+                "name": "ZEE ZEST (IND)",
+                "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
+                "scheme": 0,
+                "api": "ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735",
+                "tag": "CRICFY_SPORTZX_V1:50033:b865c7319b2350d913a4495a"
+            },
+            {
+                "name": "UNITE8 SPORTS (IND)",
+                "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
+                "scheme": 0,
+                "api": "bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060",
+                "tag": "CRICFY_SPORTZX_V1:50033:8622d951d20cabaed1fe8f8a"
             }
         ]
     },
@@ -534,96 +548,55 @@
         },
         "visible": true,
         "priority": -1,
-        "date": "05/12/2026",
+        "date": "06/12/2026",
         "time": "11:30:00",
         "category": "Football",
         "eventName": "Indian Super League",
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
         "streams": [
             {
-                "name": "SonyLiv FHD",
-                "link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "SonyLiv (Multi Audio)",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/0pjw3fych8/out/v1/b4d865949458427bb2170bca7b1d6601/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "scheme": 0,
-                "api": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708",
-                "tokenApi": null
+                "api": "65e15639d3a2d5a5db4ceda057dc583a:67dd846786e7ce75870b9c592603b9d5",
+                "tag": "CRICFY_SPORTZX_V1:50086:f6ca50af67aebfa5b166bbd0"
             },
             {
-                "name": "SonyLiv ALT",
-                "link": "https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/ll2yhkcr4h/out/v1/4807dd422b334a1f899a71d736cefe41/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "name": "SonyLiv - ALT",
+                "link": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/qlfmpspbfk/out/v1/9087354792914a4f834886dd613ed428/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "scheme": 0,
-                "api": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708",
-                "tokenApi": null
+                "api": "65e15639d3a2d5a5db4ceda057dc583a:67dd846786e7ce75870b9c592603b9d5",
+                "tag": "CRICFY_SPORTZX_V1:50086:9a065ee393e48a87c197b0c8"
             },
             {
                 "name": "SonyLiv (ENG)",
-                "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/footlive0412/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=52e193e65ec095ad5d0af36637c40f81-1796390063248",
+                "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/Footlive0512/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=b6e1b966153fcea8a1c0e2ce5621cab7-1796476464094",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null
+                "tag": "CRICFY_SPORTZX_V1:50086:d910bef784605b7135d5e782"
             },
             {
                 "name": "SonyLiv (HIN)",
-                "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive0412/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=52e193e65ec095ad5d0af36637c40f81-1796390063248",
+                "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018457/Footlive0512/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=b6e1b966153fcea8a1c0e2ce5621cab7-1796476464094",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null
+                "tag": "CRICFY_SPORTZX_V1:50086:4355437db745937683793d70"
             },
             {
-                "name": "Low",
-                "link": "http://193.47.62.50/hls/H666.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "name": "SonyLiv (BEN)",
+                "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2005444/Footlive0512/BEN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=b6e1b966153fcea8a1c0e2ce5621cab7-1796476464094",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null
+                "tag": "CRICFY_SPORTZX_V1:50086:891c1d54fc4e9497c9da1e1e"
+            },
+            {
+                "name": "LOW QUALITY",
+                "link": "http://193.47.62.41/hls/fuuuaaaqqqqq.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50086:ebaa9ff7f206d4df87b3127e"
             }
         ]
-    },
-    {
-        "teamA": {
-            "name": "Real Sociedad B",
-            "logo": "https://img.sofascore.com/api/v1/team/24360/image"
-        },
-        "teamB": {
-            "name": "Leganés",
-            "logo": "https://img.sofascore.com/api/v1/team/2845/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "13:00:00",
-        "category": "Football",
-        "eventName": "LaLiga 2",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "15:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Racing Club",
-            "logo": "https://img.sofascore.com/api/v1/team/2835/image"
-        },
-        "teamB": {
-            "name": "Deportivo",
-            "logo": "https://img.sofascore.com/api/v1/team/2832/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "13:00:00",
-        "category": "Football",
-        "eventName": "LaLiga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "15:20:00"
     },
     {
         "teamA": {
@@ -750,16 +723,16 @@
         "streams": [
             {
                 "name": "WILLOW FHD",
-                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onvhgu8qdz/out/v1/7d360f6bc3004e8885e23e795c8caa80/cenc.mpd",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onvhgu8qdz/out/v1/7d360f6bc3004e8885e23e795c8caa80/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "scheme": 0,
                 "api": "2b389be4a8512cb11cd5d14711717773:47152da11c56151a05e42e5e6eddb1ee",
-                "tokenApi": null
+                "tag": "CRICFY_SPORTZX_V1:50118:500d1c2b5d032593c18289b5"
             },
             {
-                "name": "WILLOW ALT",
-                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/onvhgu8qdz/out/v1/7d360f6bc3004e8885e23e795c8caa80/cenc.mpd",
+                "name": "SKY CRICKET FHD",
+                "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
                 "scheme": 0,
-                "api": "2b389be4a8512cb11cd5d14711717773:47152da11c56151a05e42e5e6eddb1ee",
+                "api": null,
                 "tokenApi": null
             },
             {
@@ -770,11 +743,11 @@
                 "tokenApi": null
             },
             {
-                "name": "SKY CRICKET FHD",
-                "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+                "name": "WILLOW ALT",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/onvhgu8qdz/out/v1/7d360f6bc3004e8885e23e795c8caa80/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "scheme": 0,
-                "api": null,
-                "tokenApi": null
+                "api": "2b389be4a8512cb11cd5d14711717773:47152da11c56151a05e42e5e6eddb1ee",
+                "tag": "CRICFY_SPORTZX_V1:50118:ba48b2987544e78ba2aac111"
             },
             {
                 "name": "EUROSPORT FHD",
@@ -791,10 +764,32 @@
                 "tokenApi": null
             },
             {
-                "name": "Low",
+                "name": "LOW QUALITY",
                 "link": "http://193.47.62.44/hls/JJ777AAAaa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                 "scheme": 0,
                 "api": null,
+                "tokenApi": null
+            },
+            {
+                "name": "A SPORTS HD",
+                "link": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8",
+                "scheme": 0,
+                "api": null,
+                "tokenApi": null,
+                "tag": "CRICFY_SPORTZX_V1:50118:b93a37a83a700da202865bdd"
+            },
+            {
+                "name": "WILLOW FHD",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onvhgu8qdz/out/v1/7d360f6bc3004e8885e23e795c8caa80/cenc.mpd",
+                "scheme": 0,
+                "api": "2b389be4a8512cb11cd5d14711717773:47152da11c56151a05e42e5e6eddb1ee",
+                "tokenApi": null
+            },
+            {
+                "name": "WILLOW ALT",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/onvhgu8qdz/out/v1/7d360f6bc3004e8885e23e795c8caa80/cenc.mpd",
+                "scheme": 0,
+                "api": "2b389be4a8512cb11cd5d14711717773:47152da11c56151a05e42e5e6eddb1ee",
                 "tokenApi": null
             }
         ]
@@ -816,36 +811,15 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "SKY TOP EVENT",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+                "tag": "CRICFY_SPORTZX_V1:50635:cf9627e3e93a368e1bbf2633"
             }
         ],
         "end_date": "05/12/2026",
         "end_time": "21:50:00"
-    },
-    {
-        "teamA": {
-            "name": "Augsburg",
-            "logo": "https://img.sofascore.com/api/v1/team/2600/image"
-        },
-        "teamB": {
-            "name": "Köln",
-            "logo": "https://img.sofascore.com/api/v1/team/2671/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "14:30:00",
-        "category": "Football",
-        "eventName": "Bundesliga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "16:50:00"
     },
     {
         "teamA": {
@@ -870,102 +844,6 @@
         ],
         "end_date": "06/12/2026",
         "end_time": "14:50:00"
-    },
-    {
-        "teamA": {
-            "name": "Freiburg",
-            "logo": "https://img.sofascore.com/api/v1/team/2538/image"
-        },
-        "teamB": {
-            "name": "Hoffenheim",
-            "logo": "https://img.sofascore.com/api/v1/team/2569/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "14:30:00",
-        "category": "Football",
-        "eventName": "Bundesliga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "16:50:00"
-    },
-    {
-        "teamA": {
-            "name": "Nürnberg",
-            "logo": "https://img.sofascore.com/api/v1/team/2523/image"
-        },
-        "teamB": {
-            "name": "Bochum",
-            "logo": "https://img.sofascore.com/api/v1/team/2542/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "12:00:00",
-        "category": "Football",
-        "eventName": "2. Bundesliga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "14:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Leipzig",
-            "logo": "https://img.sofascore.com/api/v1/team/36360/image"
-        },
-        "teamB": {
-            "name": "Mainz 05",
-            "logo": "https://img.sofascore.com/api/v1/team/2556/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "14:30:00",
-        "category": "Football",
-        "eventName": "Bundesliga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "16:50:00"
-    },
-    {
-        "teamA": {
-            "name": "Leverkusen",
-            "logo": "https://img.sofascore.com/api/v1/team/2681/image"
-        },
-        "teamB": {
-            "name": "M'gladbach",
-            "logo": "https://img.sofascore.com/api/v1/team/2527/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "14:30:00",
-        "category": "Football",
-        "eventName": "Bundesliga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "16:50:00"
     },
     {
         "teamA": {
@@ -1008,8 +886,39 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "DAZN SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/st6ab2wext/out/v1/9f3250f71df44c5d9f6c25a570a4bf0a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "20e1ebc18705b9d153f5140af1369f84:e571256e853c6ba8c6523660dfd8f3a7",
+                "tag": "CRICFY_SPORTZX_V1:50132:ec996b876a841f8634f18d89"
+            },
+            {
+                "name": "SKY TOP EVENT FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+                "tag": "CRICFY_SPORTZX_V1:50132:1339da5b0402e75e8a94ffa8"
+            },
+            {
+                "name": "PEACOCK ES FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqg8g6jcgw/out/v1/fc628e39e05e48e7b3f5731f0a92693c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "6a886a4d0dfdc79b45473ae44c04cfda:f266a4e379dfae9bab14dbb5fbbf51ff",
+                "tag": "CRICFY_SPORTZX_V1:50132:99a0a2bd0cf918187b24de3f"
+            },
+            {
+                "name": "Cricfy TV+ HD",
+                "link": "https://chatgpt.hereisman.net/playlist/61874/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50132:63c1881a85f99d75f5e2894e"
+            },
+            {
+                "name": "LOW QUALITY",
+                "link": "http://193.47.62.41/hls/GNNNAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50132:ebaa9ff7f206d4df87b3127e"
             }
         ],
         "end_date": "05/12/2026",
@@ -1041,366 +950,6 @@
     },
     {
         "teamA": {
-            "name": "Kaiserslautern",
-            "logo": "https://img.sofascore.com/api/v1/team/2675/image"
-        },
-        "teamB": {
-            "name": "Fürth",
-            "logo": "https://img.sofascore.com/api/v1/team/2551/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "12:00:00",
-        "category": "Football",
-        "eventName": "2. Bundesliga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "14:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Karlsruhe",
-            "logo": "https://img.sofascore.com/api/v1/team/2553/image"
-        },
-        "teamB": {
-            "name": "Kiel",
-            "logo": "https://img.sofascore.com/api/v1/team/2573/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "12:00:00",
-        "category": "Football",
-        "eventName": "2. Bundesliga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "14:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Union Berlin",
-            "logo": "https://img.sofascore.com/api/v1/team/2547/image"
-        },
-        "teamB": {
-            "name": "HSV",
-            "logo": "https://img.sofascore.com/api/v1/team/2676/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "14:30:00",
-        "category": "Football",
-        "eventName": "Bundesliga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "16:50:00"
-    },
-    {
-        "teamA": {
-            "name": "Al-Fayha",
-            "logo": "https://img.sofascore.com/api/v1/team/168094/image"
-        },
-        "teamB": {
-            "name": "Al-Fateh",
-            "logo": "https://img.sofascore.com/api/v1/team/56023/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "12:15:00",
-        "category": "Football",
-        "eventName": "Saudi Pro League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "14:35:00"
-    },
-    {
-        "teamA": {
-            "name": "Al-Riyadh",
-            "logo": "https://img.sofascore.com/api/v1/team/168088/image"
-        },
-        "teamB": {
-            "name": "Al-Hazem",
-            "logo": "https://img.sofascore.com/api/v1/team/168086/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "14:40:00",
-        "category": "Football",
-        "eventName": "Saudi Pro League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:00:00"
-    },
-    {
-        "teamA": {
-            "name": "Portsmouth",
-            "logo": "https://img.sofascore.com/api/v1/team/2/image"
-        },
-        "teamB": {
-            "name": "West Brom",
-            "logo": "https://img.sofascore.com/api/v1/team/8/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Watford",
-            "logo": "https://img.sofascore.com/api/v1/team/24/image"
-        },
-        "teamB": {
-            "name": "Millwall",
-            "logo": "https://img.sofascore.com/api/v1/team/25/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "12:30:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "14:50:00"
-    },
-    {
-        "teamA": {
-            "name": "Cardiff",
-            "logo": "https://img.sofascore.com/api/v1/team/61/image"
-        },
-        "teamB": {
-            "name": "Lincoln",
-            "logo": "https://img.sofascore.com/api/v1/team/92/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Charlton",
-            "logo": "https://img.sofascore.com/api/v1/team/47/image"
-        },
-        "teamB": {
-            "name": "Birmingham",
-            "logo": "https://img.sofascore.com/api/v1/team/9/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Wolves",
-            "logo": "https://img.sofascore.com/api/v1/team/3/image"
-        },
-        "teamB": {
-            "name": "Southampton",
-            "logo": "https://img.sofascore.com/api/v1/team/45/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Norwich",
-            "logo": "https://img.sofascore.com/api/v1/team/263/image"
-        },
-        "teamB": {
-            "name": "Wrexham",
-            "logo": "https://img.sofascore.com/api/v1/team/64/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Middlesbrough",
-            "logo": "https://img.sofascore.com/api/v1/team/36/image"
-        },
-        "teamB": {
-            "name": "Derby",
-            "logo": "https://img.sofascore.com/api/v1/team/27/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "12:30:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "14:50:00"
-    },
-    {
-        "teamA": {
-            "name": "Stoke",
-            "logo": "https://img.sofascore.com/api/v1/team/29/image"
-        },
-        "teamB": {
-            "name": "QPR",
-            "logo": "https://img.sofascore.com/api/v1/team/1/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Bristol City",
-            "logo": "https://img.sofascore.com/api/v1/team/58/image"
-        },
-        "teamB": {
-            "name": "Swansea",
-            "logo": "https://img.sofascore.com/api/v1/team/74/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "12:30:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "14:50:00"
-    },
-    {
-        "teamA": {
-            "name": "Bolton",
-            "logo": "https://img.sofascore.com/api/v1/team/5/image"
-        },
-        "teamB": {
-            "name": "Blackburn",
-            "logo": "https://img.sofascore.com/api/v1/team/46/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "12:30:00",
-        "category": "Football",
-        "eventName": "Championship",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "14:50:00"
-    },
-    {
-        "teamA": {
             "name": "Brentford",
             "logo": "https://img.sofascore.com/api/v1/team/50/image"
         },
@@ -1416,36 +965,15 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "SKY SPORTS EPL",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+                "tag": "CRICFY_SPORTZX_V1:50092:0b5b9134083115d2da197099"
             }
         ],
         "end_date": "05/12/2026",
         "end_time": "22:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Bournemouth",
-            "logo": "https://img.sofascore.com/api/v1/team/60/image"
-        },
-        "teamB": {
-            "name": "Hull",
-            "logo": "https://img.sofascore.com/api/v1/team/96/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Premier League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
     },
     {
         "teamA": {
@@ -1464,108 +992,50 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "FUBO SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omjljd4lqh/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906",
+                "tag": "CRICFY_SPORTZX_V1:50121:b824aa9f0adf7e5566e10d86"
+            },
+            {
+                "name": "NBC SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e",
+                "tag": "CRICFY_SPORTZX_V1:50121:05449e86e71904075bfc3ac8"
+            },
+            {
+                "name": "SKY SPORTS EPL DE",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+                "tag": "CRICFY_SPORTZX_V1:50121:0b5b9134083115d2da197099"
+            },
+            {
+                "name": "SKY SPORTS EPL",
+                "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50121:0b5b9134083115d2da197099"
+            },
+            {
+                "name": "Cricfy TV+ HD",
+                "link": "https://chatgpt.hereisman.net/playlist/61871/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50121:63c1881a85f99d75f5e2894e"
+            },
+            {
+                "name": "LOW QUALITY",
+                "link": "http://193.47.62.44/hls/CCCCA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50121:ebaa9ff7f206d4df87b3127e"
             }
         ],
         "end_date": "05/12/2026",
         "end_time": "19:50:00"
-    },
-    {
-        "teamA": {
-            "name": "Leeds",
-            "logo": "https://img.sofascore.com/api/v1/team/34/image"
-        },
-        "teamB": {
-            "name": "Ipswich",
-            "logo": "https://img.sofascore.com/api/v1/team/32/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Premier League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Aston Villa",
-            "logo": "https://img.sofascore.com/api/v1/team/40/image"
-        },
-        "teamB": {
-            "name": "Crystal Palace",
-            "logo": "https://img.sofascore.com/api/v1/team/7/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Premier League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Man Utd",
-            "logo": "https://img.sofascore.com/api/v1/team/35/image"
-        },
-        "teamB": {
-            "name": "Coventry",
-            "logo": "https://img.sofascore.com/api/v1/team/11/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:00:00",
-        "category": "Football",
-        "eventName": "Premier League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Chelsea",
-            "logo": "https://img.sofascore.com/api/v1/team/38/image"
-        },
-        "teamB": {
-            "name": "Liverpool",
-            "logo": "https://img.sofascore.com/api/v1/team/44/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "12:30:00",
-        "category": "Football",
-        "eventName": "Premier League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "14:50:00"
     },
     {
         "teamA": {
@@ -1577,6 +1047,7 @@
             "logo": "https://img.sofascore.com/api/v1/team/1684/image"
         },
         "visible": true,
+        "priority": -1,
         "date": "05/12/2026",
         "time": "19:45:00",
         "category": "Football",
@@ -1584,8 +1055,18 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "beIN SPORTS FHD",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
+                "tag": "CRICFY_SPORTZX_V1:50139:d3f04431f90944c5d2429061"
+            },
+            {
+                "name": "beIN ESPNAOL FHD",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+                "tag": "CRICFY_SPORTZX_V1:50139:bb378771ffc978e6ab2f7ed7"
             }
         ],
         "end_date": "05/12/2026",
@@ -1601,6 +1082,7 @@
             "logo": "https://img.sofascore.com/api/v1/team/25777/image"
         },
         "visible": true,
+        "priority": -1,
         "date": "05/12/2026",
         "time": "20:30:00",
         "category": "Football",
@@ -1609,7 +1091,10 @@
         "streams": [
             {
                 "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8",
+                "scheme": 0,
+                "api": null,
+                "tokenApi": null
             }
         ],
         "end_date": "05/12/2026",
@@ -1632,8 +1117,39 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "DAZN SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxokkf99nw/out/v1/be5678b32e2b470196740ea9926e6cc2/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "726dd7c33bc958cf5c959549327b9cec:ca9988ad7db4078ab7df8871ff8a5440",
+                "tag": "CRICFY_SPORTZX_V1:50127:ec996b876a841f8634f18d89"
+            },
+            {
+                "name": "beIN ENGLISH FHD",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+                "tag": "CRICFY_SPORTZX_V1:50127:feaaab3ac0b51013dec3069d"
+            },
+            {
+                "name": "FANCODE FHD",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+                "tag": "CRICFY_SPORTZX_V1:50127:3c04bd852be4dbbfbeced6f4"
+            },
+            {
+                "name": "ESPN DEPORTES HD",
+                "link": "https://chatgpt.hereisman.net/playlist/61873/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50127:3a5ff5a1868f11b6ffb5a215"
+            },
+            {
+                "name": "LOW QUALITY",
+                "link": "http://193.47.62.41/hls/GNNNAAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50127:ebaa9ff7f206d4df87b3127e"
             }
         ],
         "end_date": "05/12/2026",
@@ -1656,8 +1172,18 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "beIN ENGLISH FHD",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+                "tag": "CRICFY_SPORTZX_V1:50091:feaaab3ac0b51013dec3069d"
+            },
+            {
+                "name": "CAZE TV FHD",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
+                "tag": "CRICFY_SPORTZX_V1:50091:4852dc5bf04ce9bee7f05580"
             }
         ],
         "end_date": "05/12/2026",
@@ -1680,60 +1206,64 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "DAZN SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d33rymgffs/out/v1/7b2771da8a0c4f05b36e0f2e3b4cebf8/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "88c1a3572ae99aed554c973765a48093:b4deef2494b80020b15af5ac9bf71ddd",
+                "tag": "CRICFY_SPORTZX_V1:50130:ec996b876a841f8634f18d89"
+            },
+            {
+                "name": "PARAMOUNT+ FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fwrkejdaud/out/v1/cb228103be1e473d94c37fa2f0b31c7b/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "fa2249af1fd039a123b390952a867a91:b6da2e1d3cd4ba40833bc670da395a66",
+                "tag": "CRICFY_SPORTZX_V1:50130:b6df6979a475851e5019c052"
+            },
+            {
+                "name": "FUBO SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+                "tag": "CRICFY_SPORTZX_V1:50130:079db5bb7d1bce481ab9fc0a"
+            },
+            {
+                "name": "beIN ENGLISH FHD",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+                "tag": "CRICFY_SPORTZX_V1:50130:feaaab3ac0b51013dec3069d"
+            },
+            {
+                "name": "PEACOCK ES FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z3omrl5r1g/out/v1/aae7d65944a0463cb9b91f30361f79ef/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "3b9033c7792d2f71473298c59aea7772:64467c90aca00599a7bbf31ec0f8f745",
+                "tag": "CRICFY_SPORTZX_V1:50130:99a0a2bd0cf918187b24de3f"
+            },
+            {
+                "name": "SPORT 1 CZ FHD",
+                "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                "tag": "CRICFY_SPORTZX_V1:50130:d75b03ac005af28845240a6b"
+            },
+            {
+                "name": "Cricfy TV+ HD",
+                "link": "https://chatgpt.hereisman.net/playlist/61863/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50130:63c1881a85f99d75f5e2894e"
+            },
+            {
+                "name": "LOW QUALITY",
+                "link": "http://193.47.62.41/hls/A444AAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50130:ebaa9ff7f206d4df87b3127e"
             }
         ],
         "end_date": "05/12/2026",
         "end_time": "19:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Real Sociedad B",
-            "logo": "https://img.sofascore.com/api/v1/team/24360/image"
-        },
-        "teamB": {
-            "name": "Leganés",
-            "logo": "https://img.sofascore.com/api/v1/team/2845/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "13:00:00",
-        "category": "Football",
-        "eventName": "LaLiga 2",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "15:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Monza",
-            "logo": "https://img.sofascore.com/api/v1/team/2729/image"
-        },
-        "teamB": {
-            "name": "Como",
-            "logo": "https://img.sofascore.com/api/v1/team/2704/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "14:00:00",
-        "category": "Football",
-        "eventName": "Serie A",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "16:20:00"
     },
     {
         "teamA": {
@@ -1752,8 +1282,25 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "TNT SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+                "tag": "CRICFY_SPORTZX_V1:50093:a4abe4cc597688b058364394"
+            },
+            {
+                "name": "beIN ENGLISH FHD",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+                "tag": "CRICFY_SPORTZX_V1:50093:feaaab3ac0b51013dec3069d"
+            },
+            {
+                "name": "SPORT 1 CZ FHD",
+                "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+                "scheme": 0,
+                "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                "tag": "CRICFY_SPORTZX_V1:50093:d75b03ac005af28845240a6b"
             }
         ],
         "end_date": "05/12/2026",
@@ -1776,8 +1323,11 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "Laliga Hypermotion ES",
+                "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+                "scheme": 0,
+                "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+                "tag": "CRICFY_SPORTZX_V1:50660:896aa48d2be0ffa26b92e5f8"
             }
         ],
         "end_date": "05/12/2026",
@@ -1800,8 +1350,11 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "SportDigital Fussball",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+                "tag": "CRICFY_SPORTZX_V1:50633:fee4b232e270929084ac36bd"
             }
         ],
         "end_date": "05/12/2026",
@@ -1817,6 +1370,7 @@
             "logo": "https://img.sofascore.com/api/v1/team/1656/image"
         },
         "visible": true,
+        "priority": -1,
         "date": "05/12/2026",
         "time": "19:45:00",
         "category": "Football",
@@ -1825,7 +1379,10 @@
         "streams": [
             {
                 "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8",
+                "scheme": 0,
+                "api": null,
+                "tokenApi": null
             }
         ],
         "end_date": "05/12/2026",
@@ -1865,6 +1422,7 @@
             "logo": "https://img.sofascore.com/api/v1/team/1672/image"
         },
         "visible": true,
+        "priority": -1,
         "date": "05/12/2026",
         "time": "19:45:00",
         "category": "Football",
@@ -1873,7 +1431,10 @@
         "streams": [
             {
                 "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8",
+                "scheme": 0,
+                "api": null,
+                "tokenApi": null
             }
         ],
         "end_date": "05/12/2026",
@@ -1889,6 +1450,7 @@
             "logo": "https://img.sofascore.com/api/v1/team/2971/image"
         },
         "visible": true,
+        "priority": -1,
         "date": "05/12/2026",
         "time": "20:00:00",
         "category": "Football",
@@ -1897,35 +1459,14 @@
         "streams": [
             {
                 "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8",
+                "scheme": 0,
+                "api": null,
+                "tokenApi": null
             }
         ],
         "end_date": "05/12/2026",
         "end_time": "22:20:00"
-    },
-    {
-        "teamA": {
-            "name": "Rayo Vallecano",
-            "logo": "https://img.sofascore.com/api/v1/team/2818/image"
-        },
-        "teamB": {
-            "name": "Levante",
-            "logo": "https://img.sofascore.com/api/v1/team/2849/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "15:15:00",
-        "category": "Football",
-        "eventName": "LaLiga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:35:00"
     },
     {
         "teamA": {
@@ -1968,8 +1509,11 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "beIN SPORTS XTRA",
+                "link": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=XA4Zeq4hyGIL5RoIXV8tZQ&e=2096485786&scheme=https|User-Agent=Mozilla",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50141:c7cf7432cf2fccd9e628c760"
             }
         ],
         "end_date": "05/12/2026",
@@ -1985,6 +1529,7 @@
             "logo": "https://img.sofascore.com/api/v1/team/1646/image"
         },
         "visible": true,
+        "priority": -1,
         "date": "05/12/2026",
         "time": "16:15:00",
         "category": "Football",
@@ -1992,8 +1537,25 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "DAZN SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/90i3ekxfdk/out/v1/c5bfe28767de4782bc896205c2c272ad/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "eeb1c14748b60aa7ffac61e2ffb3b02c:f0981decfd1716e294d298cdd82ad2cb",
+                "tag": "CRICFY_SPORTZX_V1:50138:ec996b876a841f8634f18d89"
+            },
+            {
+                "name": "beIN SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
+                "tag": "CRICFY_SPORTZX_V1:50138:d3f04431f90944c5d2429061"
+            },
+            {
+                "name": "LOW QUALITY",
+                "link": "http://193.47.62.41/hls/G5555QQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50138:ebaa9ff7f206d4df87b3127e"
             }
         ],
         "end_date": "05/12/2026",
@@ -2016,8 +1578,11 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "Laliga Hypermotion ES",
+                "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+                "scheme": 0,
+                "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+                "tag": "CRICFY_SPORTZX_V1:50634:896aa48d2be0ffa26b92e5f8"
             }
         ],
         "end_date": "05/12/2026",
@@ -2049,74 +1614,101 @@
     },
     {
         "teamA": {
-            "name": "Racing Club",
-            "logo": "https://img.sofascore.com/api/v1/team/2835/image"
+            "name": "Pistons",
+            "logo": "https://img.sofascore.com/api/v1/team/3424/image"
         },
         "teamB": {
-            "name": "Deportivo",
-            "logo": "https://img.sofascore.com/api/v1/team/2832/image"
+            "name": "Celtics",
+            "logo": "https://img.sofascore.com/api/v1/team/3422/image"
         },
         "visible": true,
-        "date": "05/12/2026",
-        "time": "13:00:00",
-        "category": "Football",
-        "eventName": "LaLiga",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "date": "06/12/2026",
+        "time": "00:30:00",
+        "category": "Basketball",
+        "eventName": "NBA",
+        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "PRIME VIDEO HD",
+                "link": "https://chatgpt.hereisman.net/playlist/61819/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50043:b94b52fa4c3a9d3c7c77ac82"
+            },
+            {
+                "name": "NBA PASS HD",
+                "link": "https://chatgpt.hereisman.net/playlist/61814/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50043:07913397ddfd3763853beb0f"
+            },
+            {
+                "name": "Cricfy Live",
+                "link": "https://chatgpt.hereisman.net/playlist/61821/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50043:73e99768d6e014fbd8ca936d"
+            },
+            {
+                "name": "NBA LIVE [FHD]",
+                "link": null,
+                "scheme": 0,
+                "api": null,
+                "tokenApi": {
+                    "url": null,
+                    "api": "https://taifood-blog.asia/embed/nba/2026-12-04/phi-atl",
+                    "type": "embed"
+                },
+                "tag": "CRICFY_SPORTZX_V1:50043:79af69e413334651b22090b8"
             }
         ],
-        "end_date": "05/12/2026",
-        "end_time": "15:20:00"
+        "end_date": "06/12/2026",
+        "end_time": "03:30:00"
     },
     {
         "teamA": {
-            "name": "Sabadell",
-            "logo": "https://img.sofascore.com/api/v1/team/24335/image"
+            "name": "Trail Blazers",
+            "logo": "https://img.sofascore.com/api/v1/team/3414/image"
         },
         "teamB": {
-            "name": "Eibar",
-            "logo": "https://img.sofascore.com/api/v1/team/2839/image"
+            "name": "Grizzlies",
+            "logo": "https://img.sofascore.com/api/v1/team/3415/image"
         },
         "visible": true,
-        "date": "05/12/2026",
-        "time": "15:15:00",
-        "category": "Football",
-        "eventName": "LaLiga 2",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "date": "06/12/2026",
+        "time": "03:00:00",
+        "category": "Basketball",
+        "eventName": "NBA",
+        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ],
-        "end_date": "05/12/2026",
-        "end_time": "17:35:00"
-    },
-    {
-        "teamA": {
-            "name": "Konyaspor",
-            "logo": "https://img.sofascore.com/api/v1/team/3085/image"
-        },
-        "teamB": {
-            "name": "Gaziantep",
-            "logo": "https://img.sofascore.com/api/v1/team/5138/image"
-        },
-        "visible": true,
-        "date": "05/12/2026",
-        "time": "10:30:00",
-        "category": "Football",
-        "eventName": "Trendyol Süper Lig",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "streams": [
+                "name": "PRIME VIDEO HD",
+                "link": "https://chatgpt.hereisman.net/playlist/61834/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50044:b94b52fa4c3a9d3c7c77ac82"
+            },
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "Cricfy Live",
+                "link": "https://chatgpt.hereisman.net/playlist/61833/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50044:73e99768d6e014fbd8ca936d"
+            },
+            {
+                "name": "NBA LIVE [FHD]",
+                "link": null,
+                "scheme": 0,
+                "api": null,
+                "tokenApi": {
+                    "url": null,
+                    "api": "https://taifood-blog.asia/embed/nba/2026-12-04/sa-dal",
+                    "type": "embed"
+                },
+                "tag": "CRICFY_SPORTZX_V1:50044:79af69e413334651b22090b8"
             }
         ],
-        "end_date": "05/12/2026",
-        "end_time": "12:50:00"
+        "end_date": "06/12/2026",
+        "end_time": "06:00:00"
     }
 ]
