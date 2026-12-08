@@ -471,7 +471,6 @@
         },
         "formats": [
             "RAW NETWORK 247",
-            "GHD SPORTS HD",
             "RAW NETWORK HD",
             "HD QUALITY 1",
             "HD QUALITY 2",
@@ -488,42 +487,35 @@
                 "link": "https://melancholy.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
                 "publish": 1,
                 "title": "RAW NETWORK 247",
-                "type": "0"
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.41/hls/CCCCAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": "0"
+                "type": 0
             },
             {
                 "api": "",
                 "link": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
                 "publish": 1,
                 "title": "RAW NETWORK HD",
-                "type": "0"
+                "type": 0
             },
             {
                 "api": "",
                 "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
                 "publish": 1,
                 "title": "HD QUALITY 1",
-                "type": "0"
+                "type": 0
             },
             {
                 "api": "",
                 "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
                 "publish": 1,
                 "title": "HD QUALITY 2",
-                "type": "0"
+                "type": 0
             },
             {
                 "api": "",
                 "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
                 "publish": 1,
                 "title": "HD QUALITY 3",
-                "type": "0"
+                "type": 0
             }
         ],
         "slug": "raw",
@@ -709,6 +701,10 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2793/image"
         },
         "formats": [
+            "FUBO SPORTS AQ",
+            "PARAMOUNT+ - FHD",
+            "PEACOCK TV - FHD",
+            "DAZN SPORTS - FHD",
             "beIN SPORTS - FHD",
             "CBS GOLAZO AQ",
             "Sport CZ - AQ",
@@ -720,6 +716,34 @@
         "position": 35,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+                "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd",
+                "publish": 1,
+                "title": "FUBO SPORTS AQ",
+                "type": 1
+            },
+            {
+                "api": "98f41b14ba7d269f166b695019f751a4:40b414bce4e3b6a6bc21f614cef46889",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ljf6erb6uc/out/v1/10f25c3211754f24a44b483bd73dcc57/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - FHD",
+                "type": 1
+            },
+            {
+                "api": "a9b1957e18b0abe9b06bb2c355e7d88a:015407a2ab98a7ea81b0a0a59322f9d8",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xgh5sjcmhp/out/v1/482f51c94fc34bcd9d4d6983e2d619e3/cenc.mpd",
+                "publish": 1,
+                "title": "PEACOCK TV - FHD",
+                "type": 1
+            },
+            {
+                "api": "56e71379437c59fb478bbad7c08140c7:8ec2cd389e1d2a5b441a7a8e1f2d0012",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aw0g40xy6e/out/v1/0a6c390af94e46c7aa2a501a564469b5/cenc.mpd",
+                "publish": 1,
+                "title": "DAZN SPORTS - FHD",
+                "type": 1
+            },
             {
                 "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
                 "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
@@ -822,17 +846,68 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/07 16:15:00 +0000",
+            "endTime": "2026/12/08 22:15:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+            "eventName": "Championship",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 19:45:00 +0000",
+            "teamA": "Blackburn",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/46/image",
+            "teamB": "Norwich",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/263/image"
+        },
+        "formats": [
+            "beIN ENGLISH - FHD",
+            "CN SERVER HD",
+            "GHD SPORTS HD"
+        ],
+        "id": 1005,
+        "image": "null",
+        "isHot": 0,
+        "position": 48,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+                "publish": 1,
+                "title": "beIN ENGLISH - FHD",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "https://live05.yefpwmc.app/live/75915087_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.55/hls/G555AAAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "championship1",
+        "title": "English Championship1"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 18:30:00 +0000",
             "eventCat": "Football",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
             "eventName": "AFC Champions League Elite",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/07 13:45:00 +0000",
-            "teamA": "Pakhtakor",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/34310/image",
-            "teamB": "Tractor",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/53715/image"
+            "startTime": "2026/12/08 16:00:00 +0000",
+            "teamA": "Al-Gharafa",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/34312/image",
+            "teamB": "Al-Nassr",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image"
         },
         "formats": [
             "GHD SPORTS HD",
@@ -991,13 +1066,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/07 19:15:28 +0000",
+            "endTime": "2026/12/08 19:15:25 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Nj7rmsIbb5QrdADM98Wt5dT-ovFYI390SJQfV0s6Z9hKBWQLo3Cbi8o&s=10",
             "eventName": "INTERNATIONAL LEAGUE T20",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/07 14:30:16 +0000",
+            "startTime": "2026/12/08 14:30:15 +0000",
             "teamA": "IL T20",
             "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Nj7rmsIbb5QrdADM98Wt5dT-ovFYI390SJQfV0s6Z9hKBWQLo3Cbi8o&s=10",
             "teamB": "IL T20",
@@ -1109,17 +1184,17 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/07 18:30:00 +0000",
+            "endTime": "2026/12/08 20:45:00 +0000",
             "eventCat": "Football",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
             "eventName": "AFC Champions League Elite",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/07 16:00:00 +0000",
-            "teamA": "Al-Qadsiah",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-            "teamB": "Al Shamal SC",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/170366/image"
+            "startTime": "2026/12/08 18:15:00 +0000",
+            "teamA": "Al-Ahli",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+            "teamB": "Shabab Al-Ahli",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/264111/image"
         },
         "formats": [
             "GHD SPORTS HD",
@@ -1148,92 +1223,6 @@
         ],
         "slug": "afc-champions-league-elite2",
         "title": "AFC Champions League Elite2"
-    },
-    {
-        "cat": "Live Events",
-        "eventInfo": {
-            "endTime": "2026/12/07 18:30:00 +0000",
-            "eventCat": "Football",
-            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-            "eventName": "AFC Champions League Elite",
-            "eventType": "",
-            "isHot": "0",
-            "startTime": "2026/12/07 16:00:00 +0000",
-            "teamA": "Al-Wasl",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/47674/image",
-            "teamB": "Al-Ittihad",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/34315/image"
-        },
-        "formats": [
-            "GHD SPORTS HD",
-            "CN SERVER HD"
-        ],
-        "id": 775,
-        "image": "null",
-        "isHot": 0,
-        "position": 115,
-        "publish": 1,
-        "resolved_streams": [
-            {
-                "api": "",
-                "link": "http://193.47.62.41/hls/TTTTAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
-                "publish": 1,
-                "title": "CN SERVER HD",
-                "type": 0
-            }
-        ],
-        "slug": "afc-champions-league-elite3",
-        "title": "AFC Champions League Elite3"
-    },
-    {
-        "cat": "Live Events",
-        "eventInfo": {
-            "endTime": "2026/12/07 20:45:00 +0000",
-            "eventCat": "Football",
-            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-            "eventName": "AFC Champions League Elite",
-            "eventType": "",
-            "isHot": "0",
-            "startTime": "2026/12/07 18:15:00 +0000",
-            "teamA": "Al-Hilal",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-            "teamB": "Al-Ain",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/37082/image"
-        },
-        "formats": [
-            "GHD SPORTS HD",
-            "CN SERVER HD"
-        ],
-        "id": 776,
-        "image": "null",
-        "isHot": 0,
-        "position": 116,
-        "publish": 1,
-        "resolved_streams": [
-            {
-                "api": "",
-                "link": "http://193.47.62.41/hls/TTTTAAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/07428422_tsc.m3u8",
-                "publish": 1,
-                "title": "CN SERVER HD",
-                "type": 0
-            }
-        ],
-        "slug": "afc-champions-league-elite4",
-        "title": "AFC Champions League Elite4"
     },
     {
         "cat": "Live Events",
@@ -1942,6 +1931,180 @@
     {
         "cat": "Live Events",
         "eventInfo": {
+            "endTime": "2026/12/08 13:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+            "eventName": "Liga F Moeve",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 11:00:00 +0000",
+            "teamA": "Athletic Club",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/77877/image",
+            "teamB": "Deportivo AlavÃ©s",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/388473/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 869,
+        "image": "null",
+        "isHot": 0,
+        "position": 181,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.44/hls/HTTT.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "f-laliga1",
+        "title": "null"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 14:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+            "eventName": "Liga F Moeve",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 12:00:00 +0000",
+            "teamA": "FC Badalona Women",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/77893/image",
+            "teamB": "Valencia",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/77909/image"
+        },
+        "formats": [
+            "hdh"
+        ],
+        "id": 870,
+        "image": "null",
+        "isHot": 0,
+        "position": 182,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.44/hls/Q333A.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "hdh",
+                "type": 0
+            }
+        ],
+        "slug": "f-laliga2",
+        "title": "null"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 17:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+            "eventName": "Liga F Moeve",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 15:00:00 +0000",
+            "teamA": "AtlÃ©tico de Madrid",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/77879/image",
+            "teamB": "C. Adeje Tenerife",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/202971/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 871,
+        "image": "null",
+        "isHot": 0,
+        "position": 183,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/K777AAAAAQQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": "0"
+            }
+        ],
+        "slug": "f-laliga3",
+        "title": "null"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 19:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+            "eventName": "Liga F Moeve",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 17:00:00 +0000",
+            "teamA": "FC Barcelona",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/77889/image",
+            "teamB": "Espanyol",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/38323/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 872,
+        "image": "null",
+        "isHot": 0,
+        "position": 184,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/J444.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": "0"
+            }
+        ],
+        "slug": "f-laliga4",
+        "title": "null"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 20:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+            "eventName": "Liga F Moeve",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 18:00:00 +0000",
+            "teamA": "Real Madrid",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/305051/image",
+            "teamB": "Madrid CFF",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/253896/image"
+        },
+        "formats": [
+            ""
+        ],
+        "id": 873,
+        "image": "null",
+        "isHot": 0,
+        "position": 185,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "vz",
+                "title": "",
+                "type": "0"
+            }
+        ],
+        "slug": "f-laliga5",
+        "title": "null"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
             "endTime": "2026/12/07 15:30:00 +0000",
             "eventCat": "Football",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
@@ -2148,9 +2311,12 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/22576/image"
         },
         "formats": [
-            "TSN SPORTS - FHD",
             "D SPORTS FHD",
-            "CN SERVER HD"
+            "TSN SPORTS - FHD",
+            "FOX SPORTS FHD",
+            "CN SERVER HD",
+            "GHD SPORTS SD",
+            "GHD SPORTS HD"
         ],
         "id": 884,
         "image": "null",
@@ -2159,6 +2325,13 @@
         "publish": 1,
         "resolved_streams": [
             {
+                "api": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
+                "publish": 1,
+                "title": "D SPORTS FHD",
+                "type": 1
+            },
+            {
                 "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
                 "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
                 "publish": 1,
@@ -2166,10 +2339,10 @@
                 "type": 1
             },
             {
-                "api": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
+                "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
                 "publish": 1,
-                "title": "D SPORTS FHD",
+                "title": "FOX SPORTS FHD",
                 "type": 1
             },
             {
@@ -2178,10 +2351,398 @@
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?|Referer=https://xlz.domainkqt.cc/",
+                "publish": 1,
+                "title": "GHD SPORTS SD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/QQQQAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
             }
         ],
         "slug": "world-cup5",
         "title": "World Cup5"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 21:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
+            "eventName": "Football League Trophy",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 19:00:00 +0000",
+            "teamA": "Huddersfield",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/59/image",
+            "teamB": "Newcastle U21",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/43511/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 982,
+        "image": "null",
+        "isHot": 0,
+        "position": 210,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/D888aAqqqq.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "efl_cup1",
+        "title": "English Carabao Cup1"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 21:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
+            "eventName": "Football League Trophy",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 19:00:00 +0000",
+            "teamA": "MK Dons",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/4/image",
+            "teamB": "Chelsea U21",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/36539/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 983,
+        "image": "null",
+        "isHot": 0,
+        "position": 211,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/D888aAq.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "efl-cup2",
+        "title": "EFL CUP 2"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 22:00:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
+            "eventName": "Football League Trophy",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 19:30:00 +0000",
+            "teamA": "Bradford",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/22/image",
+            "teamB": "Forest U21",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/324738/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 984,
+        "image": "null",
+        "isHot": 0,
+        "position": 212,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/gtgtgtgt.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "efl-cup3",
+        "title": "EFL CUP 3"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 22:15:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+            "eventName": "Championship",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 19:45:00 +0000",
+            "teamA": "Millwall",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
+            "teamB": "Sheffield Utd",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 1006,
+        "image": "null",
+        "isHot": 0,
+        "position": 230,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/tkkkAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "championship2",
+        "title": "english-championship2"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 22:15:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+            "eventName": "Championship",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 19:45:00 +0000",
+            "teamA": "QPR",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/1/image",
+            "teamB": "Wolves",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image"
+        },
+        "formats": [
+            "Lincoln vs Wrexham",
+            "CN SERVER HD"
+        ],
+        "id": 1026,
+        "image": "null",
+        "isHot": 0,
+        "position": 237,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/QTTTQQQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "Lincoln vs Wrexham",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            }
+        ],
+        "slug": "championship3",
+        "title": "championship3"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 22:15:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+            "eventName": "Championship",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 19:45:00 +0000",
+            "teamA": "Swansea",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
+            "teamB": "Bolton",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image"
+        },
+        "formats": [
+            "Middlesbrough vs Bristol City"
+        ],
+        "id": 1029,
+        "image": "null",
+        "isHot": 0,
+        "position": 238,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.55/hls/nssssAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "Middlesbrough vs Bristol City",
+                "type": 0
+            }
+        ],
+        "slug": "championship4",
+        "title": "championship4"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 22:15:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+            "eventName": "Championship",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 19:45:00 +0000",
+            "teamA": "West Brom",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
+            "teamB": "Cardiff",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 1030,
+        "image": "null",
+        "isHot": 0,
+        "position": 239,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/tkkkAAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "championship5",
+        "title": "championship5"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 22:15:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+            "eventName": "Championship",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 19:45:00 +0000",
+            "teamA": "Wrexham",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
+            "teamB": "Charlton",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 1031,
+        "image": "null",
+        "isHot": 0,
+        "position": 240,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.50/hls/kfffAAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "championship6",
+        "title": "championship6"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 22:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+            "eventName": "Championship",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 20:00:00 +0000",
+            "teamA": "Birmingham",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
+            "teamB": "Watford",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/24/image"
+        },
+        "formats": [
+            "PARAMOUNT+ - AQ",
+            "GHD SPORTS HD"
+        ],
+        "id": 1032,
+        "image": "null",
+        "isHot": 0,
+        "position": 241,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "dd564ce6ea42136e413d8d18ba4eda5e:f49a28f4ac60bf390c4a89f96554f9ff",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lvfql4t30e/out/v1/0e7cd57db7a346bdb57f1b84809f5ef7/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/DOOOAAAAAQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "championship7",
+        "title": "championship7"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/08 22:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+            "eventName": "Championship",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/08 20:00:00 +0000",
+            "teamA": "West Ham",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/37/image",
+            "teamB": "Middlesbrough",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/36/image"
+        },
+        "formats": [
+            "PARAMOUNT+ - AQ",
+            "GHD SPORTS HD"
+        ],
+        "id": 1033,
+        "image": "null",
+        "isHot": 0,
+        "position": 242,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "5aed837655fb76359bf334dd41a4cb53:45ffea1919db680a77ca36b6347e123b",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/00yfltkazn/out/v1/2b25a20b39c240959f90e6a09abe980c/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.50/hls/KCCCQQQQQA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "championship8",
+        "title": "championship8"
     },
     {
         "cat": "Live Events",
@@ -2444,83 +3005,5 @@
         ],
         "slug": "uefa-champions-league11",
         "title": "uefa-champions-league11"
-    },
-    {
-        "cat": "Live Events",
-        "eventInfo": {
-            "endTime": "2026/12/07 20:45:00 +0000",
-            "eventCat": "Football",
-            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-            "eventName": "AFC Champions League Elite",
-            "eventType": "",
-            "isHot": "0",
-            "startTime": "2026/12/07 18:15:00 +0000",
-            "teamA": "Al-Sadd",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/39733/image",
-            "teamB": "Al-Jawiya",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/213877/image"
-        },
-        "formats": [
-            "GHD SPORTS HD",
-            "CN SERVER HD"
-        ],
-        "id": 1183,
-        "image": "null",
-        "isHot": 0,
-        "position": 319,
-        "publish": 1,
-        "resolved_streams": [
-            {
-                "api": "",
-                "link": "http://193.47.62.41/hls/TTTTAAAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/75915087_tsc.m3u8",
-                "publish": 1,
-                "title": "CN SERVER HD",
-                "type": 0
-            }
-        ],
-        "slug": "afc-champions-league-elite5",
-        "title": "AFC Champions League Elite"
-    },
-    {
-        "cat": "Live Events",
-        "eventInfo": {
-            "endTime": "2026/12/07 20:45:00 +0000",
-            "eventCat": "Football",
-            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-            "eventName": "AFC Champions League Elite",
-            "eventType": "",
-            "isHot": "0",
-            "startTime": "2026/12/07 18:15:00 +0000",
-            "teamA": "Esteghlal",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/34316/image",
-            "teamB": "Neftchi",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/36256/image"
-        },
-        "formats": [
-            "CN SERVER HD"
-        ],
-        "id": 1186,
-        "image": "null",
-        "isHot": 0,
-        "position": 322,
-        "publish": 1,
-        "resolved_streams": [
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
-                "publish": 1,
-                "title": "CN SERVER HD",
-                "type": 0
-            }
-        ],
-        "slug": "afc-champions-league-elite6",
-        "title": "AFC Champions League Elite"
     }
 ]
