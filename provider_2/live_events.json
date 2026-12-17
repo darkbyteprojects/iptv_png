@@ -224,10 +224,10 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image"
         },
         "formats": [
+            "PARAMOUNT+ - AQ",
             "beIN SPORTS - FHD",
             "SKY SPORTS EPL - FHD",
             "CBS SPORTS - AQ",
-            "FANCODE ENG - AQ",
             "NOVA SPORTS - AQ",
             "SKY SPORTS EPL - AQ",
             "GHD SPORTS HD",
@@ -240,6 +240,13 @@
         "position": 2,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "8de63169a27f710505a3147c9b653f8f:d821c22f5902f458b0ab64eeab3a2b76",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7hm1wghz7f/out/v1/507085484d8446a4b82f797602db49db/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
             {
                 "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
                 "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
@@ -259,13 +266,6 @@
                 "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
                 "publish": 1,
                 "title": "CBS SPORTS - AQ",
-                "type": 1
-            },
-            {
-                "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-                "publish": 1,
-                "title": "FANCODE ENG - AQ",
                 "type": 1
             },
             {
@@ -310,49 +310,6 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/18 00:00:31 +0000",
-            "eventCat": "Cricket",
-            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-            "eventName": "One Day International Women",
-            "eventType": "",
-            "isHot": "0",
-            "startTime": "2026/12/17 18:00:00 +0000",
-            "teamA": "WI-W",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-            "teamB": "PAK-W",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image"
-        },
-        "formats": [
-            "FANCODE ENG - FHD",
-            "FANCODE IN"
-        ],
-        "id": 13,
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSkotXSF-rp1zW3Fzn9RCdZO4Omt9ESLb9B66S8X5QSbHS8tFbTytXybI&s=10",
-        "isHot": 0,
-        "position": 4,
-        "publish": 1,
-        "resolved_streams": [
-            {
-                "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "publish": 1,
-                "title": "FANCODE ENG - FHD",
-                "type": 1
-            },
-            {
-                "api": "",
-                "link": "https://in-mc-vod.fancode.com/mumbai/4251264_english_hls_1d8db238139892_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo%2F9.11.1+%28Linux%3BAndroid+13%29+AndroidXMedia3%2F1.6.1&Referer=https%3A%2F%2Ffancode.com%2F",
-                "publish": 1,
-                "title": "FANCODE IN",
-                "type": 0
-            }
-        ],
-        "slug": "live3_pak-sri",
-        "title": "live3-theashes"
-    },
-    {
-        "cat": "Live Events",
-        "eventInfo": {
             "endTime": "2026/12/18 09:30:05 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
@@ -366,10 +323,8 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image"
         },
         "formats": [
-            "Willow Cricbuzz - AQ",
             "FANCODE ENG AQ ",
             "TNT SPORTS FHD",
-            "Willow ALT - FHD",
             "PTV SPORTS - AQ",
             "TAPMAD ENG - FHD",
             "TAPMAD ENG - FHD",
@@ -382,13 +337,6 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e",
-                "link": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
-                "publish": 1,
-                "title": "Willow Cricbuzz - AQ",
-                "type": 1
-            },
-            {
                 "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
                 "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
                 "publish": 1,
@@ -400,13 +348,6 @@
                 "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F150.0.0.0+Safari%2F537.36+Edg%2F150.0.0.0&Origin=https%3A%2F%2Famazon.com",
                 "publish": 1,
                 "title": "TNT SPORTS FHD",
-                "type": 1
-            },
-            {
-                "api": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e",
-                "link": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
-                "publish": 1,
-                "title": "Willow ALT - FHD",
                 "type": 1
             },
             {
@@ -444,13 +385,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/17 17:55:54 +0000",
+            "endTime": "2026/12/18 17:55:27 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
             "eventName": "ENGLAND TOUR OF SOUTH AFRICA",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/17 08:00:00 +0000",
+            "startTime": "2026/12/18 08:00:16 +0000",
             "teamA": "SA",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
             "teamB": "ENG",
@@ -474,6 +415,41 @@
         "resolved_streams": [],
         "slug": "live9-sa- aus",
         "title": "live9-accu19"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/18 10:00:30 +0000",
+            "eventCat": "Cricket",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+            "eventName": "One Day International Women",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/18 04:30:24 +0000",
+            "teamA": "SL-W",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+            "teamB": "AUS-W",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image"
+        },
+        "formats": [
+            "FANCODE - AQ"
+        ],
+        "id": 42,
+        "image": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/chn.png&scale=crop&cquality=40&location=origin&w=64&h=64",
+        "isHot": 0,
+        "position": 8,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+                "publish": 1,
+                "title": "FANCODE - AQ",
+                "type": 1
+            }
+        ],
+        "slug": "live14-sl-aus",
+        "title": "live14-npl"
     },
     {
         "cat": "Live Events",
@@ -992,17 +968,17 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/17 11:30:18 +0000",
+            "endTime": "2026/12/18 10:00:11 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
             "eventName": "Mens CWC Qualifiers Playoff",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/17 03:15:00 +0000",
-            "teamA": "JSY",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/199277/image",
-            "teamB": "CAN",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/189195/image"
+            "startTime": "2026/12/18 03:15:00 +0000",
+            "teamA": "NEP",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/187772/image",
+            "teamB": "NAM",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/199275/image"
         },
         "formats": [
             "English | Jersey v Canada (2nd Innings)"
@@ -1027,17 +1003,17 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/17 11:30:45 +0000",
+            "endTime": "2026/12/18 10:00:34 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
             "eventName": "Mens CWC Qualifiers Playoff",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/17 03:15:00 +0000",
-            "teamA": "ITA",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/417772/image",
-            "teamB": "KUW",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/187773/image"
+            "startTime": "2026/12/18 03:15:00 +0000",
+            "teamA": "UGA",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/402381/image",
+            "teamB": "UAE",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/187771/image"
         },
         "formats": [
             "English | Italy v Kuwait (2nd Innings)"
@@ -2174,13 +2150,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/17 19:25:32 +0000",
+            "endTime": "2026/12/18 19:24:02 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Nj7rmsIbb5QrdADM98Wt5dT-ovFYI390SJQfV0s6Z9hKBWQLo3Cbi8o&s=10",
             "eventName": "INTERNATIONAL LEAGUE T20",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/17 14:30:24 +0000",
+            "startTime": "2026/12/18 14:30:55 +0000",
             "teamA": "IL T20",
             "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Nj7rmsIbb5QrdADM98Wt5dT-ovFYI390SJQfV0s6Z9hKBWQLo3Cbi8o&s=10",
             "teamB": "IL T20",
@@ -2269,6 +2245,49 @@
         ],
         "slug": "live10-pak-eng",
         "title": "live10-new-west"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/18 04:00:34 +0000",
+            "eventCat": "Cricket",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+            "eventName": "BANGLADESH WOMEN TOUR OF NEW ZEALAND",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/17 22:00:27 +0000",
+            "teamA": "NZ-W",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+            "teamB": "BAN-W",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image"
+        },
+        "formats": [
+            "TNT SPORTS FHD",
+            "SonyLiv English AQ"
+        ],
+        "id": 43,
+        "image": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/pal.png&scale=crop&cquality=40&location=origin&w=64&h=64",
+        "isHot": 0,
+        "position": 103,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+                "publish": 1,
+                "title": "TNT SPORTS FHD",
+                "type": 1
+            },
+            {
+                "api": "777ad30d13c686df928959d8ddb43bec:95a1dc7e7b3fac80d5a85b8078a58e41",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dlacdoyvs3/out/v1/620bd7b7c08f48d3a257c23b46572d8c/cenc.mpd",
+                "publish": 1,
+                "title": "SonyLiv English AQ",
+                "type": 1
+            }
+        ],
+        "slug": "live15-nz-ban-w",
+        "title": "live15-ilt20"
     },
     {
         "cat": "Live Events",
@@ -3549,6 +3568,7 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image"
         },
         "formats": [
+            "PARAMOUNT+ - AQ",
             "TNT SPORTS - FHD",
             "PREMIER SPORTS AQ",
             "GHD SPORTS HD",
@@ -3561,6 +3581,13 @@
         "position": 151,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "227557e3b116800210f86978ddd98c5c:744d69509f047240056688fe7b71c021",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ol5bk3gkwu/out/v1/52ec26b138c8467ba72ddb053bd7f3a6/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
             {
                 "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
                 "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
@@ -3616,6 +3643,7 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/3051/image"
         },
         "formats": [
+            "PARAMOUNT+ - AQ",
             "GHD SPORTS HD",
             "HD SERVER ",
             "CN SERVER HD"
@@ -3626,6 +3654,13 @@
         "position": 152,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "e5e737ff16cd235833d1ff421d8f6c11:7064f25b8add2468358ef1f28c1ab4b7",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kgeeqt1tfn/out/v1/5a46a6655d104813900a3ceb0e7b2db8/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
             {
                 "api": "",
                 "link": "http://193.47.62.44/hls/KIKIKIQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -3718,6 +3753,7 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2859/image"
         },
         "formats": [
+            "PARAMOUNT+ - AQ",
             "TNT SPORTS - FHD",
             "CN SERVER HD",
             "GHD SPORTS HD",
@@ -3729,6 +3765,13 @@
         "position": 164,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "1dae2ae1befc2a00f366700246f3f0af:503c2a613834db9cf50376d7fe256fc3",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xqu752nomk/out/v1/b39b765edaaa4d4d99e7dcb9eeff32f6/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
             {
                 "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
                 "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?",
@@ -3933,6 +3976,7 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/126304/image"
         },
         "formats": [
+            "PARAMOUNT+ - AQ",
             "GHD SPORTS HD",
             "HD SERVER ",
             "CN SERVER HD"
@@ -3943,6 +3987,13 @@
         "position": 234,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "58f012e185077362d903a2d8a7ab5fed:4ae5a01952dbd8431d97dd39106241db",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kvgteutj8p/out/v1/52578da1ec084aab828dd50b4358a514/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
             {
                 "api": "",
                 "link": "http://193.47.62.55/hls/FGGGAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -3984,6 +4035,7 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/1783/image"
         },
         "formats": [
+            "PARAMOUNT+ - AQ",
             "Sport CZ - AQ",
             "CN SPORTS HD",
             "GHD SPORTS HD",
@@ -3995,6 +4047,13 @@
         "position": 235,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "a0f43f87dcc4025db673e55b4a3a3cbe:2c4130ad3482eb18c77c4dc092e81678",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4u0t9rkq3/out/v1/cfe9d99cde9b4ae19eb6185ead2ef681/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
             {
                 "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
                 "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
@@ -4043,6 +4102,7 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/264619/image"
         },
         "formats": [
+            "PARAMOUNT+ - AQ",
             "GHD SPORTS HD",
             "CN SERVER HD",
             "HD SERVER "
@@ -4053,6 +4113,13 @@
         "position": 236,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
             {
                 "api": "",
                 "link": "http://193.47.62.44/hls/KIKIKIQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
@@ -4419,6 +4486,7 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2825/image"
         },
         "formats": [
+            "DAZN SPORTS - AQ",
             "GHD SPORTS HD",
             "CN SERVER HD",
             "HD SERVER "
@@ -4429,6 +4497,13 @@
         "position": 294,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "a63fc4185168d63b5e133e4cf7263405:f56cc85fa302cf206a18077aa025835d",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hqlyhqimyo/out/v1/ea8db9aabaf6440e88fc46d3dab63689/cenc.mpd",
+                "publish": 1,
+                "title": "DAZN SPORTS - AQ",
+                "type": 1
+            },
             {
                 "api": "",
                 "link": "http://193.47.62.41/hls/VDDDD.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
@@ -4470,7 +4545,9 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image"
         },
         "formats": [
+            "DAZN SPORTS - AQ",
             "PREMIER SPORTS - AQ",
+            "FANCODE ENG  - AQ",
             "ESPN DEPORTES - AQ",
             "GHD SPORTS HD",
             "CN SERVER HD",
@@ -4483,10 +4560,24 @@
         "publish": 1,
         "resolved_streams": [
             {
+                "api": "0a3a53852489855cd4acae2728800d53:898d45eb47775998e5beff59196885ee",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gea9bdvff1/out/v1/270030ca5b2747078e0dcd8431b59a3f/cenc.mpd",
+                "publish": 1,
+                "title": "DAZN SPORTS - AQ",
+                "type": 1
+            },
+            {
                 "api": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
                 "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
                 "publish": 1,
                 "title": "PREMIER SPORTS - AQ",
+                "type": 1
+            },
+            {
+                "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
+                "publish": 1,
+                "title": "FANCODE ENG  - AQ",
                 "type": 1
             },
             {
@@ -4524,13 +4615,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/17 13:13:49 +0000",
+            "endTime": "2026/12/18 13:00:52 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png",
             "eventName": "BIG BASH LEAGUE",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/17 08:15:40 +0000",
+            "startTime": "2026/12/18 08:15:47 +0000",
             "teamA": "BBL",
             "teamAFlag": "https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
             "teamB": "BBL",
@@ -4612,6 +4703,7 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2353/image"
         },
         "formats": [
+            "PARAMOUNT+ - AQ",
             "TNT SPORTS - AQ",
             "GHD SPORTS HD",
             "HD SERVER "
@@ -4622,6 +4714,13 @@
         "position": 303,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "bdbdc41b2c1cde97d5184e60517b4594:4bafdff4612f4c896ff60d928a9cf7dd",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/myaqkndcc8/out/v1/a585ac96ae964e9e9bb761e966edc96e/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
             {
                 "api": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
                 "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
@@ -4697,5 +4796,88 @@
         ],
         "slug": "championship9",
         "title": "Championship"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/18 14:15:47 +0000",
+            "eventCat": "Cricket",
+            "eventLogo": "https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_webp/www.bizasialive.com/wp-content/uploads/2026/12/asiacup-u19-cricket.jpg",
+            "eventName": "ACC WOMEN'S U19 ASIA CUP",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/18 05:00:38 +0000",
+            "teamA": "Asia Cup, U19",
+            "teamAFlag": "https://images.seeklogo.com/logo-png/49/1/asia-cup-logo-png_seeklogo-497917.png",
+            "teamB": "Asia Cup, U19",
+            "teamBFlag": "https://images.seeklogo.com/logo-png/49/1/asia-cup-logo-png_seeklogo-497917.png"
+        },
+        "formats": [
+            "WILLOW CRICBUZZ - FHD",
+            "SonyLiv English AQ",
+            "WILLOW ALT - FHD",
+            "STARZPLAY - FHD",
+            "WILLOW SPORTS AQ",
+            "PTV SPORTS - AQ",
+            "TEN CRICKET HD"
+        ],
+        "id": 1202,
+        "image": "null",
+        "isHot": 0,
+        "position": 336,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "f884ee8819dfda246b09f1b751ff1797:4f25a404d1dc78e8fd1d7c8ffe685996",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
+                "publish": 1,
+                "title": "WILLOW CRICBUZZ - FHD",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A162.0%29+Gecko%2F20100101+Firefox%2F162.0&Referer=https%3A%2F%2Fwww.sonyliv.com%2F&Origin=https%3A%2F%2Fwww.sonyliv.com&x-playback-session-id=7b0646982bf3e3dea46b56e2bbc9dae3-1797410066255",
+                "publish": 1,
+                "title": "SonyLiv English AQ",
+                "type": 0
+            },
+            {
+                "api": "f884ee8819dfda246b09f1b751ff1797:4f25a404d1dc78e8fd1d7c8ffe685996",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
+                "publish": 1,
+                "title": "WILLOW ALT - FHD",
+                "type": 1
+            },
+            {
+                "api": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
+                "link": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+                "publish": 1,
+                "title": "STARZPLAY - FHD",
+                "type": 1
+            },
+            {
+                "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+                "link": "https://live-pv-ta.amazon.fastly-edge.com/sin-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F144.0.0.0+Safari%2F537.36",
+                "publish": 1,
+                "title": "WILLOW SPORTS AQ",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+                "publish": 1,
+                "title": "PTV SPORTS - AQ",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+                "publish": 1,
+                "title": "TEN CRICKET HD",
+                "type": 0
+            }
+        ],
+        "slug": "acc1",
+        "title": "acc"
     }
 ]
