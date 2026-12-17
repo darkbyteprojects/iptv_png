@@ -1798,5 +1798,45 @@
             }
         ],
         "title": "NBA"
+    },
+    {
+        "category": "Football",
+        "event_info": {
+            "end_time": "17/12/2026 02:50:00",
+            "event_name": "Primera A",
+            "start_time": "17/12/2026 00:30:00",
+            "team_a": "Atlético Bucaramanga",
+            "team_a_flag": "https://img.sofascore.com/api/v1/team/6103/image",
+            "team_b": "Independiente Santa Fe",
+            "team_b_flag": "https://img.sofascore.com/api/v1/team/6116/image"
+        },
+        "id": 64,
+        "image": "https://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
+        "streams": [
+            {
+                "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+                "drm_scheme": "clearkey",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+                "name": "FOX DEPORTES ",
+                "token_api": ""
+            },
+            {
+                "drm_key": "",
+                "drm_scheme": "",
+                "link": "",
+                "name": "WIN +",
+                "token_api": {
+                    "api": "https://stream85x.sbs/global1.php?channel=winplus",
+                    "default_string": "N8x7Y%m+6n",
+                    "ip_api": "https://api.ipify.org/",
+                    "link_key": "playback_url",
+                    "request_body_type": "text",
+                    "request_type": "get",
+                    "type": "embed",
+                    "url": ""
+                }
+            }
+        ],
+        "title": "Primera A"
     }
 ]
