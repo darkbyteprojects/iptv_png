@@ -323,12 +323,13 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image"
         },
         "formats": [
+            "Willow Cricbuzz - AQ",
             "FANCODE ENG AQ ",
             "TNT SPORTS FHD",
+            "Willow ALT - FHD",
             "PTV SPORTS - AQ",
             "TAPMAD ENG - FHD",
-            "TAPMAD ENG - FHD",
-            "Willow Cricket LQ"
+            "Willow Cricket HD"
         ],
         "id": 21,
         "image": "https://cricketvectors.akamaized.net/Series/1LY.png?impolicy=default_web",
@@ -336,6 +337,13 @@
         "position": 5,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94",
+                "link": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+                "publish": 1,
+                "title": "Willow Cricbuzz - AQ",
+                "type": 1
+            },
             {
                 "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
                 "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
@@ -351,17 +359,17 @@
                 "type": 1
             },
             {
+                "api": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+                "publish": 1,
+                "title": "Willow ALT - FHD",
+                "type": 1
+            },
+            {
                 "api": "",
                 "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
                 "publish": 1,
                 "title": "PTV SPORTS - AQ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-                "publish": 1,
-                "title": "TAPMAD ENG - FHD",
                 "type": 0
             },
             {
@@ -375,7 +383,7 @@
                 "api": "",
                 "link": "http://193.47.62.55/hls/55GGG.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
                 "publish": 1,
-                "title": "Willow Cricket LQ",
+                "title": "Willow Cricket HD",
                 "type": 0
             }
         ],
