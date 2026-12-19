@@ -15,8 +15,14 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image"
         },
         "formats": [
-            "PREMIER SPORTS FHD",
-            "CN SERVER HD"
+            "FUBO SPORTS FHD",
+            "SKY SPORT EPL - FHD",
+            "FUBO SPORTS AQ",
+            "HOTSTAR HIN AQ (IN IP)",
+            "GHD SPORTS HD",
+            "CN SERVER HD",
+            "HD SERVER ",
+            "FAST SERVER HD"
         ],
         "id": 748,
         "image": "null",
@@ -25,17 +31,59 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+                "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+                "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
                 "publish": 1,
-                "title": "PREMIER SPORTS FHD",
+                "title": "FUBO SPORTS FHD",
                 "type": 1
+            },
+            {
+                "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "SKY SPORT EPL - FHD",
+                "type": 1
+            },
+            {
+                "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+                "publish": 1,
+                "title": "FUBO SPORTS AQ",
+                "type": 1
+            },
+            {
+                "api": "c912a27c489e4fdd99d06ab355750000:1022fc6c10cb4d1e9ca16aaed9a10315",
+                "link": "https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089816/bff4ea8511d044bcab8ed809f3005e61/index.mpd?|Cookie=hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8&User-Agent=Hotstar%3Bin.startv.hotstar%2F25.01.27.5.3788+%28Android%2F13%29&Referer=https://www.hotstar.com/&origin=https://www.hotstar.com",
+                "publish": 1,
+                "title": "HOTSTAR HIN AQ (IN IP)",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.55/hls/Q5555AA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
             },
             {
                 "api": "",
                 "link": "https://live05.yefpwmc.app/live/33982309_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+                "publish": 1,
+                "title": "HD SERVER ",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558681_gqzm.m3u8?auth_key=1797695399-0-0-e9d1bc969f945498abee8d66991a4c55&token=86af870f8e40822a&device=4&platform=rrty",
+                "publish": 1,
+                "title": "FAST SERVER HD",
                 "type": 0
             }
         ],
@@ -631,7 +679,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2026/12/19 15:00:00 +0000",
             "teamA": "Leeds",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
@@ -639,15 +687,48 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image"
         },
         "formats": [
+            "FUBO SPORTS FHD",
+            "SKY SPORT EPL - FHD",
+            "USA SPORTS  HD",
+            "GHD SPORTS HD",
             "CN SERVER HD",
-            "HD SERVER "
+            "HD SERVER ",
+            "FAST SERVER HD"
         ],
         "id": 751,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 19,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "0785d7e1b294ce5bb05674bf6ac65092:b6803ee18b8e4fee4b2a4325ae4c7a2d",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5th1wwohfv/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
+                "publish": 1,
+                "title": "FUBO SPORTS FHD",
+                "type": 1
+            },
+            {
+                "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+                "publish": 1,
+                "title": "SKY SPORT EPL - FHD",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "https://chatgpt.hereisman.net/playlist/62917/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "publish": 1,
+                "title": "USA SPORTS  HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.44/hls/Q5555A.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
             {
                 "api": "",
                 "link": "https://live05.yefpwmc.app/live/14830711_tsc.m3u8",
@@ -660,6 +741,13 @@
                 "link": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
                 "publish": 1,
                 "title": "HD SERVER ",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558674_gqzm.m3u8?auth_key=1797695524-0-0-66558fedf8780c4a6a91185f56ecc648&token=bbdf9afa4f8557f9&device=4&platform=rrty",
+                "publish": 1,
+                "title": "FAST SERVER HD",
                 "type": 0
             }
         ],
@@ -765,19 +853,11 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2814/image"
         },
         "formats": [
-            "DAZN SPORTS - FHD",
-            "TSN SPORTS - FHD",
-            "beIN SPORTS - FHD",
-            "FANCODE ENGLISH - AQ",
-            "CAZE TV BR - AQ ",
-            "ESPN DEPORTES - AQ",
-            "ESPN DEPORTES HD",
-            "CN SERVER HD",
+            "FANCODE ENG FHD",
+            "ESPN DEPORTES - FHD",
             "GHD SPORTS HD",
-            "GHD SPORTS LQ",
-            "TAPMAD - AQ",
-            "BeIN Arabic HD",
-            "FAST SERVER HD"
+            "CN SERVER HD",
+            "HD SERVER "
         ],
         "id": 757,
         "image": "null",
@@ -786,94 +866,38 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "acc4d93b0f0a2db72f97d5068cf4af3e:6c8a1c20471e606fabb8a31eae233849",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4vqqwhzaqs/out/v1/e19b35302b474cc9a04c42ebfb4ead85/cenc.mpd",
-                "publish": 1,
-                "title": "DAZN SPORTS - FHD",
-                "type": 1
-            },
-            {
-                "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-                "publish": 1,
-                "title": "TSN SPORTS - FHD",
-                "type": 1
-            },
-            {
-                "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-                "publish": 1,
-                "title": "beIN SPORTS - FHD",
-                "type": 1
-            },
-            {
                 "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
                 "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
                 "publish": 1,
-                "title": "FANCODE ENGLISH - AQ",
-                "type": 1
-            },
-            {
-                "api": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
-                "publish": 1,
-                "title": "CAZE TV BR - AQ ",
+                "title": "FANCODE ENG FHD",
                 "type": 1
             },
             {
                 "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
                 "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
                 "publish": 1,
-                "title": "ESPN DEPORTES - AQ",
+                "title": "ESPN DEPORTES - FHD",
                 "type": 1
             },
             {
                 "api": "",
-                "link": "https://chatgpt.hereisman.net/playlist/62417/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-                "publish": 1,
-                "title": "ESPN DEPORTES HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
-                "publish": 1,
-                "title": "CN SERVER HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.44/hls/gtgtgtaAA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36&origin=https://nadia01eo.tn76degree12ec3out.cfd&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc/",
+                "link": "http://193.47.62.59/hls/PDDD.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://hlsdemo2.furcaloid.com/live/00586094.m3u8",
+                "link": "https://live05.yefpwmc.app/live/07428422_tsc.m3u8",
                 "publish": 1,
-                "title": "GHD SPORTS LQ",
+                "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8",
                 "publish": 1,
-                "title": "TAPMAD - AQ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8|referer=https://1.syria-player.com/albaplayer/live/",
-                "publish": 1,
-                "title": "BeIN Arabic HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=7828100369704e7d0820cb3469fa9713&wsABSTime=1797136528|referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-                "publish": 1,
-                "title": "FAST SERVER HD",
+                "title": "HD SERVER ",
                 "type": 0
             }
         ],
@@ -974,7 +998,10 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image"
         },
         "formats": [
+            "DAZN SPORTS - FHD",
+            "BEIN SPORTS FHD",
             "SKY BUNDESLIGA - AQ",
+            "GHD SPORTS HD",
             "CN SERVER HD",
             "HD SERVER "
         ],
@@ -985,11 +1012,32 @@
         "publish": 1,
         "resolved_streams": [
             {
+                "api": "24f600f83db2e7d3d13bc2bfb15e6237:4c0489113fa0725b56482a83c600e9c5",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0faazbynrr/out/v1/2eab3d82ee7345a4bddc8bd84e938c03/cenc.mpd",
+                "publish": 1,
+                "title": "DAZN SPORTS - FHD",
+                "type": 1
+            },
+            {
+                "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+                "publish": 1,
+                "title": "BEIN SPORTS FHD",
+                "type": 1
+            },
+            {
                 "api": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8",
                 "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
                 "publish": 1,
                 "title": "SKY BUNDESLIGA - AQ",
                 "type": 1
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/LEEEQQQAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
             },
             {
                 "api": "",
@@ -1025,6 +1073,8 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2671/image"
         },
         "formats": [
+            "DAZN SPORTS - FHD",
+            "GHD SPORTS HD",
             "CN SERVER HD",
             "HD SERVER "
         ],
@@ -1034,6 +1084,20 @@
         "position": 29,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "0efba3b021f95981931181d31e9d67e9:b29fcb86197e503605143ab8d495e1f5",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uxyzviuyeo/out/v1/eb76af6e8df14ae69e0cc5998cfecafb/cenc.mpd",
+                "publish": 1,
+                "title": "DAZN SPORTS - FHD",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/LEEEQQQAAAQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
             {
                 "api": "",
                 "link": "https://live05.yefpwmc.app/live/97885009_tsc.m3u8",
@@ -1161,6 +1225,7 @@
         "formats": [
             "BEIN SPORTS FHD",
             "SPORT CZ FHD",
+            "GHD SPORTS HD",
             "CN SERVER HD",
             "HD SERVER "
         ],
@@ -1183,6 +1248,13 @@
                 "publish": 1,
                 "title": "SPORT CZ FHD",
                 "type": 1
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/GPPPAAAAQQQQ.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36&origin=https://nadia01eo.tn76degree12ec3out.cfd&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
             },
             {
                 "api": "",
@@ -1218,15 +1290,10 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image"
         },
         "formats": [
-            "FUBO SPORTS - AQ",
-            "PARAMOUNT+ - AQ",
-            "DAZN ITALIA - AQ",
-            "CBS SPORTS - AQ",
-            "BeIN SPORTS FHD",
-            "SPORT CZ - AQ",
+            "BEIN SPORTS FHD",
+            "SPORT CZ FHD",
             "GHD SPORTS HD",
-            "CN SERVER HD",
-            "FAST SERVER HD"
+            "CN SERVER HD"
         ],
         "id": 772,
         "image": "null",
@@ -1235,66 +1302,31 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-                "publish": 1,
-                "title": "FUBO SPORTS - AQ",
-                "type": 1
-            },
-            {
-                "api": "e9b3c9d98d1d6cbea1f234df85f39718:f8ef71eef2db825325e60123ee23bde2",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zm2h3us5uc/out/v1/44dc90d30b4a45898795101c5d4754c4/cenc.mpd",
-                "publish": 1,
-                "title": "PARAMOUNT+ - AQ",
-                "type": 1
-            },
-            {
-                "api": "aad2a9ae57afb9f0a3b8a251a2924323:52517472d2a6b2dac6087567be468908",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clz3k7ano8/out/v1/2447e20cead64f5aad34b408df662e81/cenc.mpd",
-                "publish": 1,
-                "title": "DAZN ITALIA - AQ",
-                "type": 1
-            },
-            {
-                "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36&Origin=https://amazon.com",
-                "publish": 1,
-                "title": "CBS SPORTS - AQ",
-                "type": 1
-            },
-            {
                 "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                 "publish": 1,
-                "title": "BeIN SPORTS FHD",
+                "title": "BEIN SPORTS FHD",
                 "type": 1
             },
             {
                 "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-                "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+                "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
                 "publish": 1,
-                "title": "SPORT CZ - AQ",
+                "title": "SPORT CZ FHD",
                 "type": 1
             },
             {
                 "api": "",
-                "link": "'https://live05.yefpwmc.app/live/18812304_tsc.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "link": "http://193.47.62.59/hls/LWWWAAAAQQQQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
+                "link": "https://live05.yefpwmc.app/live/75748097_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://hlsdemo2.furcaloid.com/live/00584759.m3u8",
-                "publish": 1,
-                "title": "FAST SERVER HD",
                 "type": 0
             }
         ],
@@ -1385,7 +1417,6 @@
         },
         "formats": [
             "CN SERVER HD",
-            "GHD SPORTS SD",
             "HD SERVER "
         ],
         "id": 805,
@@ -1396,21 +1427,14 @@
         "resolved_streams": [
             {
                 "api": "",
-                "link": "https://live05.yefpwmc.app/live/88508431_tsc.m3u8",
+                "link": "https://live05.yefpwmc.app/live/14707124_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "http://193.47.62.44/hls/4BBBAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-                "publish": 1,
-                "title": "GHD SPORTS SD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8",
                 "publish": 1,
                 "title": "HD SERVER ",
                 "type": 0
@@ -1418,6 +1442,111 @@
         ],
         "slug": "portuguese-primeira-liga2",
         "title": "Portuguese Primeira Liga2"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/19 19:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "eventName": "Coupe de France",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/19 17:00:00 +0000",
+            "teamA": "Chateaubriant",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/6929/image",
+            "teamB": "Brest",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/1715/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 824,
+        "image": "null",
+        "isHot": 0,
+        "position": 38,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/LWWWA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "french-ligue1",
+        "title": "French Ligue1"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/19 19:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "eventName": "Coupe de France",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/19 17:00:00 +0000",
+            "teamA": "Lannion",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/304000/image",
+            "teamB": "Le Mans",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/1672/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 825,
+        "image": "null",
+        "isHot": 0,
+        "position": 39,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/LWWWAAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "french-ligue2",
+        "title": "French Ligue2"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/19 19:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "eventName": "Coupe de France",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/19 17:00:00 +0000",
+            "teamA": "Racing Club",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/271880/image",
+            "teamB": "Le Havre",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/1662/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 826,
+        "image": "null",
+        "isHot": 0,
+        "position": 40,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/LWWWAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "french-ligue-3",
+        "title": "French Ligue 3"
     },
     {
         "cat": "Live Events",
@@ -1532,6 +1661,76 @@
     {
         "cat": "Live Events",
         "eventInfo": {
+            "endTime": "2026/12/19 19:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "eventName": "Coupe de France",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/19 17:00:00 +0000",
+            "teamA": "St Paul en Jarez",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/1074340/image",
+            "teamB": "Troyes",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/1652/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 1003,
+        "image": "null",
+        "isHot": 0,
+        "position": 46,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/LWWWAAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "french-ligue-4",
+        "title": "french-ligue-4"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/19 19:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "eventName": "Coupe de France",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/19 17:00:00 +0000",
+            "teamA": "Cosne",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/455451/image",
+            "teamB": "Auxerre",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 1004,
+        "image": "null",
+        "isHot": 0,
+        "position": 47,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/LWWWAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "french-ligue-5",
+        "title": "french-ligue-5"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
             "endTime": "2026/12/19 15:00:00 +0000",
             "eventCat": "Football",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
@@ -1604,6 +1803,8 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2561/image"
         },
         "formats": [
+            "DAZN SPORTS - FHD",
+            "GHD SPORTS HD",
             "CN SERVER HD",
             "HD SERVER "
         ],
@@ -1613,6 +1814,20 @@
         "position": 49,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "26995032dc518c9534a44c8971aec678:2015bd5aed76031873527604723f1539",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fz0ggr31fm/out/v1/8d8a55a7719d457ea593bc8367e19195/cenc.mpd",
+                "publish": 1,
+                "title": "DAZN SPORTS - FHD",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/LEEEQQQA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36&origin=https://nadia01eo.tn76degree12ec3out.cfd&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
             {
                 "api": "",
                 "link": "https://live05.yefpwmc.app/live/88508431_tsc.m3u8",
@@ -1639,7 +1854,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": "1",
             "startTime": "2026/12/19 15:00:00 +0000",
             "teamA": "Bournemouth",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
@@ -1647,27 +1862,51 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image"
         },
         "formats": [
+            "FUBO SPORTS FHD",
+            "CN SERVER HD",
             "GHD SPORTS HD",
-            "CN SERVER HD"
+            "FAST SERVER HD",
+            "HD SERVER "
         ],
         "id": 749,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 53,
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "",
-                "link": "http://193.47.62.55/hls/KIIIA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "api": "409eca4d172bc4bbe0350b2193262294:d82a59ae46b6bb9d5c2163896c3f5c3b",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xctuuf1pgk/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
                 "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
+                "title": "FUBO SPORTS FHD",
+                "type": 1
             },
             {
                 "api": "",
                 "link": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/Q5555.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558660_gqzm.m3u8?auth_key=1797695523-0-0-caec02c65e7bb0c81e9c1d33de1edda6&token=278e217cfffa0fd6&device=4&platform=rrty",
+                "publish": 1,
+                "title": "FAST SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://xoilac-tructiepbongda.vip/truc-tiep/afc-bournemouth-vs-coventry-city-luc-2200-ngay-19-12-2026/",
+                "publish": 1,
+                "title": "HD SERVER ",
                 "type": 0
             }
         ],
@@ -1690,14 +1929,14 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image"
         },
         "formats": [
-            "FUBO SPORTS - AQ",
+            "FUBO SPORTS - FHD",
             "SKY SPORTS EPL - FHD",
-            "SKY SPORTS EPL - SD",
-            "USA SPORTS HD",
-            "CN SERVER HD",
+            "PEACOCK TV HD",
             "GHD SPORTS HD",
-            "HD SERVER ",
-            "FAST SERVER HD"
+            "SKY SPORTS EPL - AQ",
+            "CN SERVER HD",
+            "FAST SERVER HD",
+            "HD SERVER "
         ],
         "id": 750,
         "image": "null",
@@ -1706,10 +1945,10 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "6c8a1e5cbc1751ed3b1993224b091873:539079ab24dce3c343f8ca995682ba15",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/05jdglmcqf/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+                "api": "594d39417928630c13797dd096333b94:638a0c713e9c281b5d4079b8baea521d",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
                 "publish": 1,
-                "title": "FUBO SPORTS - AQ",
+                "title": "FUBO SPORTS - FHD",
                 "type": 1
             },
             {
@@ -1721,16 +1960,23 @@
             },
             {
                 "api": "",
-                "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0mpd",
+                "link": "https://chatgpt.hereisman.net/playlist/62930/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
                 "publish": 1,
-                "title": "SKY SPORTS EPL - SD",
+                "title": "PEACOCK TV HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://chatgpt.hereisman.net/playlist/62528/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+                "link": "http://193.47.62.41/hls/Q5555AAQQQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
                 "publish": 1,
-                "title": "USA SPORTS HD",
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0mpd",
+                "publish": 1,
+                "title": "SKY SPORTS EPL - AQ",
                 "type": 0
             },
             {
@@ -1742,23 +1988,16 @@
             },
             {
                 "api": "",
-                "link": "http://193.47.62.48/hls/KIKIKI.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://xoilaczmz.co/truc-tiep/coventry-city-vs-aston-villa-luc-2330-ngay-13-12-2026/link/3/",
-                "publish": 1,
-                "title": "HD SERVER ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558629_gqzm.m3u8?auth_key=1797182732-0-0-fa6fa4774d1c4a279e63379d96416fd4&token=58cf8d9aba6bdf69&device=4&platform=rrty",
+                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558677_gqzm.m3u8?auth_key=1797704562-0-0-1b5a06666ad2e984b6e6b4037df05c6d&token=b534e046424d079e&device=4&platform=rrty",
                 "publish": 1,
                 "title": "FAST SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797701793-0-0-2ba27bc341cc940bf494ea7cbb7c067b",
+                "publish": 1,
+                "title": "HD SERVER ",
                 "type": 0
             }
         ],
@@ -1781,6 +2020,8 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2676/image"
         },
         "formats": [
+            "DAZN SPORTS - FHD",
+            "GHD SPORTS HD",
             "CN SERVER HD",
             "HD SERVER "
         ],
@@ -1790,6 +2031,20 @@
         "position": 55,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "4e4a6348a983c911d7184f1e71316e60:2c73e50407f40d7e609bf6b55c9b7d74",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wxjeam5dbi/out/v1/bab059d1fd5e453bb8e2ba840df64c1b/cenc.mpd",
+                "publish": 1,
+                "title": "DAZN SPORTS - FHD",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/LEEEQQQAAA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36&origin=https://nadia01eo.tn76degree12ec3out.cfd&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
             {
                 "api": "",
                 "link": "https://live05.yefpwmc.app/live/33860426_tsc.m3u8",
@@ -1894,7 +2149,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
             "eventName": "Bundesliga",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2026/12/19 17:30:00 +0000",
             "teamA": "Leipzig",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
@@ -1902,43 +2157,51 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image"
         },
         "formats": [
-            "DAZN SPORTS - AQ",
+            "BEIN SPORTS FHD",
+            "USA SPORTS HD",
             "GHD SPORTS HD",
             "CN SERVER HD",
-            "Fast forward HD"
+            "FAST SERVER HD"
         ],
         "id": 1023,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 69,
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "62803ceea31d438a90cdfda7a9b6d9ca:0a1762acc30eba2f22890e838c8ce455",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4wzd70qdt/out/v1/adfbc349fb584d1b8feee611476d0373/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+                "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
                 "publish": 1,
-                "title": "DAZN SPORTS - AQ",
+                "title": "BEIN SPORTS FHD",
                 "type": 1
             },
             {
                 "api": "",
-                "link": "http://193.47.62.44/hls/VTTT.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "link": "https://chatgpt.hereisman.net/playlist/62928/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "publish": 1,
+                "title": "USA SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.59/hls/Q999AAAAAQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.yefpwmc.app/live/97885009_tsc.m3u8",
+                "link": "https://live05.yefpwmc.app/live/07428422_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://hlsdemo2.furcaloid.com/live/00588119.m3u8",
+                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566288_gqzm.m3u8?auth_key=1797704562-0-0-8f89b490d2cff95cd21f457451b528b4&token=b4e3053268a206c5&device=4&platform=rrty",
                 "publish": 1,
-                "title": "Fast forward HD",
+                "title": "FAST SERVER HD",
                 "type": 0
             }
         ],
@@ -2031,52 +2294,17 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/18 22:30:00 +0000",
-            "eventCat": "Football",
-            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1139/image/dark",
-            "eventName": "Première Ligue, Féminine",
-            "eventType": "",
-            "isHot": "0",
-            "startTime": "2026/12/18 20:00:00 +0000",
-            "teamA": "Marseille",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/231972/image",
-            "teamB": "Montpellier",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/36701/image"
-        },
-        "formats": [
-            "GHD SPORTS HD"
-        ],
-        "id": 1060,
-        "image": "null",
-        "isHot": 0,
-        "position": 76,
-        "publish": 1,
-        "resolved_streams": [
-            {
-                "api": "",
-                "link": "http://193.47.62.48/hls/J555AAQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            }
-        ],
-        "slug": "french-premiere-ligue1",
-        "title": "French Premiere Ligue1"
-    },
-    {
-        "cat": "Live Events",
-        "eventInfo": {
-            "endTime": "2026/12/18 22:30:00 +0000",
+            "endTime": "2026/12/19 22:30:00 +0000",
             "eventCat": "Football",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
             "eventName": "Coupe de France",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/18 20:00:00 +0000",
-            "teamA": "Pontarlier",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/59241/image",
-            "teamB": "Saint-Étienne",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/1678/image"
+            "startTime": "2026/12/19 20:00:00 +0000",
+            "teamA": "Saint-Pierre Milizac",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/334258/image",
+            "teamB": "PSG",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/1644/image"
         },
         "formats": [
             "GHD SPORTS HD"
@@ -2604,11 +2832,11 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image"
         },
         "formats": [
-            "DAZN SPORTS - AQ",
-            "beIN SPORTS - FHD",
-            "FANCODE - AQ",
-            "ESPN DEPORTES - AQ",
-            "ESPN DEPORTES HD",
+            "BeIN SPORTS FHD",
+            "PREMIERE SPORTS FHD",
+            "FANCODE ENG - AQ",
+            "D SPORTS FHD",
+            "ESPN DEPORTES FHD",
             "CN SERVER HD",
             "GHD SPORTS HD",
             "HD SERVER "
@@ -2620,57 +2848,57 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "5f64bac4703a61723c596eed1bc5cf7f:5f5f0033db4eaa1ab0ca6633c7f8e98e",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xjmhkbohib/out/v1/f3a5b3217dd84f79ad10dfc65821810b/cenc.mpd",
-                "publish": 1,
-                "title": "DAZN SPORTS - AQ",
-                "type": 1
-            },
-            {
                 "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
                 "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
                 "publish": 1,
-                "title": "beIN SPORTS - FHD",
+                "title": "BeIN SPORTS FHD",
+                "type": 1
+            },
+            {
+                "api": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "PREMIERE SPORTS FHD",
                 "type": 1
             },
             {
                 "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
                 "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
                 "publish": 1,
-                "title": "FANCODE - AQ",
+                "title": "FANCODE ENG - AQ",
+                "type": 1
+            },
+            {
+                "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "D SPORTS FHD",
                 "type": 1
             },
             {
                 "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
                 "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
                 "publish": 1,
-                "title": "ESPN DEPORTES - AQ",
+                "title": "ESPN DEPORTES FHD",
                 "type": 1
             },
             {
                 "api": "",
-                "link": "https://chatgpt.hereisman.net/playlist/62439/load-playlist-multi?|Referer=https://gooz.aapmains.net",
-                "publish": 1,
-                "title": "ESPN DEPORTES HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/02456966_tsc.m3u8",
+                "link": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "http://193.47.62.59/hls/SZSZSZAAAQQQQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "link": "http://193.47.62.59/hls/I333.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://hlsdemo2.furcaloid.com/live/00586324.m3u8",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
                 "publish": 1,
                 "title": "HD SERVER ",
                 "type": 0
@@ -3110,13 +3338,9 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/2824/image"
         },
         "formats": [
-            "DAZN SPORTS - FHD",
             "beIN SPORTS - FHD",
-            "FANCODE - FHD",
-            "D Sports - FHD",
-            "ESPN DEPORTES - FHD",
-            "CN SERVER HD",
-            "GHD SPORTS HD"
+            "FANCODE ENG - FHD",
+            "ESPN DEPORTES - FHD"
         ],
         "id": 800,
         "image": "null",
@@ -3125,31 +3349,17 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "fc88a8329ddfbbd35d9cb8bac5149fa3:0d17753f4899b30b5bd0291bc8b2791e",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wjdxoluamd/out/v1/84bb7c03ead1444fa9e757a1a6d9e809/cenc.mpd",
-                "publish": 1,
-                "title": "DAZN SPORTS - FHD",
-                "type": 1
-            },
-            {
-                "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+                "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
                 "publish": 1,
                 "title": "beIN SPORTS - FHD",
                 "type": 1
             },
             {
-                "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
                 "publish": 1,
-                "title": "FANCODE - FHD",
-                "type": 1
-            },
-            {
-                "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "publish": 1,
-                "title": "D Sports - FHD",
+                "title": "FANCODE ENG - FHD",
                 "type": 1
             },
             {
@@ -3158,20 +3368,6 @@
                 "publish": 1,
                 "title": "ESPN DEPORTES - FHD",
                 "type": 1
-            },
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/75915087_tsc.m3u8",
-                "publish": 1,
-                "title": "CN SERVER HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.44/hls/LUUUAAAAQQQQQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
             }
         ],
         "slug": "laliga6",
@@ -4128,7 +4324,7 @@
         "resolved_streams": [
             {
                 "api": "",
-                "link": "http://193.47.62.55/hls/RJJJAAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "link": "http://193.47.62.41/hls/POPOPOAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
                 "type": 0
@@ -4153,7 +4349,10 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image"
         },
         "formats": [
-            "GHD SPORTS HD"
+            "PARAMOUNT+ FHD",
+            "GHD SPORTS HD",
+            "CN SERVER HD",
+            "HD SERVER "
         ],
         "id": 1032,
         "image": "null",
@@ -4162,10 +4361,31 @@
         "publish": 1,
         "resolved_streams": [
             {
+                "api": "dbf0d3b1f068db6e2df896687cab862e:87526bc4e5ff670c7344159543a35956",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6sctzuw6gp/out/v1/76a08776af29425bb26cc9054d8374b3/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ FHD",
+                "type": 1
+            },
+            {
                 "api": "",
-                "link": "http://193.47.62.50/hls/LPPPAAAQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "link": "http://193.47.62.44/hls/BFFFAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel3.m3u8",
+                "publish": 1,
+                "title": "HD SERVER ",
                 "type": 0
             }
         ],
@@ -4188,9 +4408,10 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image"
         },
         "formats": [
-            "beIN SPORTS - AQ",
+            "BEIN SPORTS - FHD",
             "GHD SPORTS HD",
-            "CBS SPORTS HD"
+            "HD SERVER ",
+            "CN SERVER HD"
         ],
         "id": 1033,
         "image": "null",
@@ -4199,24 +4420,31 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+                "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
                 "publish": 1,
-                "title": "beIN SPORTS - AQ",
+                "title": "BEIN SPORTS - FHD",
                 "type": 1
             },
             {
                 "api": "",
-                "link": "http://193.47.62.59/hls/KSSSAAQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "link": "http://193.47.62.50/hls/IVVVAaaaa.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=af958485d1f77e4fb876332d3c57fbd5&wsABSTime=1797122016|referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel23.m3u8",
                 "publish": 1,
-                "title": "CBS SPORTS HD",
+                "title": "HD SERVER ",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.yefpwmc.app/live/18812304_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
                 "type": 0
             }
         ],
@@ -4265,73 +4493,6 @@
         ],
         "slug": "egyptian-premier-league-1",
         "title": "egyptian premier League 1"
-    },
-    {
-        "cat": "Live Events",
-        "eventInfo": {
-            "endTime": "2026/12/19 19:30:00 +0000",
-            "eventCat": "Football",
-            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1139/image/dark",
-            "eventName": "Première Ligue, Féminine",
-            "eventType": "",
-            "isHot": "0",
-            "startTime": "2026/12/19 17:00:00 +0000",
-            "teamA": "Strasbourg",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/404735/image",
-            "teamB": "PSG",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/55505/image"
-        },
-        "formats": [
-            "DAZN SPORTS - AQ",
-            "GHD SPORTS SD",
-            "CN SERVER HD",
-            "FAST SERVER HD",
-            "HD SERVER "
-        ],
-        "id": 1061,
-        "image": "null",
-        "isHot": 0,
-        "position": 259,
-        "publish": 1,
-        "resolved_streams": [
-            {
-                "api": "42c3e00db1dd20e09a556dae5b5e7327:db7ae0e97b4d5aed8afdab79f5a66897",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/66jjgduqfn/out/v1/835289e88bf545409aea6a773367d11f/cenc.mpd",
-                "publish": 1,
-                "title": "DAZN SPORTS - AQ",
-                "type": 1
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.41/hls/YFFFAAQQQ.m3u8|origin=http://www.fawanews.sc/&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS SD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/18812304_tsc.m3u8",
-                "publish": 1,
-                "title": "CN SERVER HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
-                "publish": 1,
-                "title": "FAST SERVER HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://hlsdemo2.furcaloid.com/live/00584426.m3u8",
-                "publish": 1,
-                "title": "HD SERVER ",
-                "type": 0
-            }
-        ],
-        "slug": "french-premiere-ligue2",
-        "title": "French Premiere Ligue2"
     },
     {
         "cat": "Live Events",
@@ -4613,9 +4774,7 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image"
         },
         "formats": [
-            "GHD SPORTS HD",
-            "FAST SERVER HD",
-            "CN SERVER HD"
+            "GHD SPORTS HD"
         ],
         "id": 1178,
         "image": "null",
@@ -4625,23 +4784,9 @@
         "resolved_streams": [
             {
                 "api": "",
-                "link": "http://193.47.62.55/hls/RJJJAAAAQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "link": "http://193.47.62.55/hls/BKKKAAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live1920.myloventransitcdn.com/livecdn/channel-22.flv?auth_key=3000001797079115-0-0-deb6ff89ddfeba22c68e7a3d76d53362|referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false&user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-                "publish": 1,
-                "title": "FAST SERVER HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/18812304_tsc.m3u8",
-                "publish": 1,
-                "title": "CN SERVER HD",
                 "type": 0
             }
         ],
