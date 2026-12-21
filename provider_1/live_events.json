@@ -493,14 +493,21 @@
         "streams": [
             {
                 "name": "SonyLiv (ENG)",
-                "link": "https://dai.google.com/linear/hls/event/HbYHMQi6RayDq1OFZ_-O-Q/master.m3u8|User-Agent=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0&Referer=https://www.sonyliv.com/",
+                "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/footlive2112/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=2b4039b88866ef5120565c80760adb30-1797858862882",
                 "scheme": 0,
                 "api": null,
                 "tag": "CRICFY_SPORTZX_V1:50086:dfe0adff41f3658242777f19"
             },
             {
+                "name": "SonyLiv (HIN)",
+                "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/footlive2112/HIN/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=2b4039b88866ef5120565c80760adb30-1797858862882",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50086:4355437db745937683793d70"
+            },
+            {
                 "name": "SD SERVER",
-                "link": "http://193.47.62.50/hls/QNNNAAQQQQQAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "link": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                 "scheme": 0,
                 "api": null,
                 "tag": "CRICFY_SPORTZX_V1:50086:ebaa9ff7f206d4df87b3127e"
@@ -546,81 +553,6 @@
                 "scheme": 0,
                 "api": null,
                 "tokenApi": null
-            }
-        ]
-    },
-    {
-        "teamA": {
-            "name": "AUS",
-            "logo": "https://img.sofascore.com/api/v1/team/187746/image"
-        },
-        "teamB": {
-            "name": "NZ",
-            "logo": "https://img.sofascore.com/api/v1/team/187755/image"
-        },
-        "visible": true,
-        "priority": -1,
-        "date": "21/12/2026",
-        "time": "00:30:00",
-        "category": "Cricket",
-        "eventName": "Trans-Tasman Trophy",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-        "streams": [
-            {
-                "name": "WILLOW FHD",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rlutnzjgxe/out/v1/9707ddec886d4a228bf299c1a9b88fcc/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e",
-                "tag": "CRICFY_SPORTZX_V1:50062:330df3b825fbd36ef14f6eb4"
-            },
-            {
-                "name": "TNT FHD",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-                "tag": "CRICFY_SPORTZX_V1:50062:a4abe4cc597688b058364394"
-            },
-            {
-                "name": "FANCODE FHD",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-                "scheme": 0,
-                "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-                "tag": "CRICFY_SPORTZX_V1:50062:3c04bd852be4dbbfbeced6f4"
-            },
-            {
-                "name": "WILLOW ALT",
-                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/enc/rlutnzjgxe/out/v1/9707ddec886d4a228bf299c1a9b88fcc/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e",
-                "tag": "CRICFY_SPORTZX_V1:50062:6cbc9d3aed625b9f87d0bdf4"
-            },
-            {
-                "name": "TAPMAD FHD",
-                "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|Referer=https://tapmad.com/",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50062:c0ead20e08260477977ccf7f"
-            },
-            {
-                "name": "TEN SPORTS HD",
-                "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50062:49d4358348a1c20cdeb94f72"
-            },
-            {
-                "name": "PTV SPORTS HD",
-                "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50062:75589d810bc7b742c37457ee"
-            },
-            {
-                "name": "SD SERVER",
-                "link": "http://193.47.62.55/hls/55GGG.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50062:ebaa9ff7f206d4df87b3127e"
             }
         ]
     },
@@ -694,61 +626,6 @@
     },
     {
         "teamA": {
-            "name": "Clippers",
-            "logo": "https://img.sofascore.com/api/v1/team/3425/image"
-        },
-        "teamB": {
-            "name": "Pacers",
-            "logo": "https://img.sofascore.com/api/v1/team/3419/image"
-        },
-        "visible": true,
-        "date": "21/12/2026",
-        "time": "03:00:00",
-        "category": "Basketball",
-        "eventName": "NBA",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "streams": [
-            {
-                "name": "CLIPPERS (IN-ARENA)",
-                "link": "https://digitalstream.nba.com/s/q/iq__2BRm1Tcwe8okdme4cUKxk7EVeYgu/rep/playout/default/hls-clear/playlist.m3u8?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50060:038f4aa69079467129c95b2f"
-            },
-            {
-                "name": "PACERS (IN-ARENA)",
-                "link": "https://digitalstream.nba.com/s/q/iq__BKG7S2giZTyvfVA8rsCQmrxzTJn/rep/playout/default/hls-clear/playlist.m3u8?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50060:214e19bab7ecbd14086ca9b2"
-            },
-            {
-                "name": "SERVER 1 HD",
-                "link": "https://chatgpt.hereisman.net/playlist/63141/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50060:1dc271b93bb0b5218c089b4a"
-            },
-            {
-                "name": "HD SERVER",
-                "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/731eb3e9-ef69-4eae-93ef-321f23f36b06/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50060:2ed24266cd762c22ca61f711"
-            },
-            {
-                "name": "SD SERVER",
-                "link": "http://193.47.62.41/hls/ILLLAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50060:ebaa9ff7f206d4df87b3127e"
-            }
-        ],
-        "end_date": "21/12/2026",
-        "end_time": "06:00:00"
-    },
-    {
-        "teamA": {
             "name": "Al-Ittihad",
             "logo": "https://img.sofascore.com/api/v1/team/34315/image"
         },
@@ -788,8 +665,32 @@
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
         "streams": [
             {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+                "name": "DZ SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbxenytzqs/out/v1/2a3c01f08f8342259fce84d7de6242bf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "70553d934840c8b2c494c48a7cfeada1:36fb010eabc5a48be336262d989b5090",
+                "tag": "CRICFY_SPORTZX_V1:50127:ec996b876a841f8634f18d89"
+            },
+            {
+                "name": "FOX SPORTS FHD",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "scheme": 0,
+                "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+                "tag": "CRICFY_SPORTZX_V1:50127:a52b5eafe861bd2b05dadbcf"
+            },
+            {
+                "name": "TAPMAD FHD",
+                "link": "https://t-prod-bd.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8?|Referer=https://tapmad.com/",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50127:c0ead20e08260477977ccf7f"
+            },
+            {
+                "name": "SD SERVER",
+                "link": "http://193.47.62.41/hls/EEEEAAAAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "scheme": 0,
+                "api": null,
+                "tag": "CRICFY_SPORTZX_V1:50127:ebaa9ff7f206d4df87b3127e"
             }
         ],
         "end_date": "21/12/2026",
@@ -917,28 +818,6 @@
     },
     {
         "teamA": {
-            "name": "STA",
-            "logo": "https://img.sofascore.com/api/v1/team/187762/image"
-        },
-        "teamB": {
-            "name": "HEA",
-            "logo": "https://img.sofascore.com/api/v1/team/187736/image"
-        },
-        "visible": true,
-        "date": "21/12/2026",
-        "time": "08:15:00",
-        "category": "Cricket",
-        "eventName": "Big Bash League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "streams": [
-            {
-                "name": "Link 1",
-                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
-            }
-        ]
-    },
-    {
-        "teamA": {
             "name": "SIX",
             "logo": "https://img.sofascore.com/api/v1/team/187764/image"
         },
@@ -1005,64 +884,5 @@
         ],
         "end_date": "21/12/2026",
         "end_time": "22:20:00"
-    },
-    {
-        "teamA": {
-            "name": "CAN",
-            "logo": "https://img.sofascore.com/api/v1/team/189195/image"
-        },
-        "teamB": {
-            "name": "UGA",
-            "logo": "https://img.sofascore.com/api/v1/team/402381/image"
-        },
-        "visible": true,
-        "priority": -1,
-        "date": "21/12/2026",
-        "time": "03:15:00",
-        "category": "Cricket",
-        "eventName": "Mens CWC Qualifiers Playoff",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-        "streams": [
-            {
-                "name": "ICC TV - FHD",
-                "link": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797853914~acl=*%2Fchannel(vcg-01-ch-hd-07)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTg%3D%3D~hmac=adaed98fe7ebec50cc7f533cbd3e2716b74a60f66da8f7319288c01853aa1d2b/manifest.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-                "tokenApi": null
-            }
-        ]
-    },
-    {
-        "teamA": {
-            "name": "NEP",
-            "logo": "https://img.sofascore.com/api/v1/team/187772/image"
-        },
-        "teamB": {
-            "name": "KUW",
-            "logo": "https://img.sofascore.com/api/v1/team/187773/image"
-        },
-        "visible": true,
-        "priority": -1,
-        "date": "21/12/2026",
-        "time": "03:15:00",
-        "category": "Cricket",
-        "eventName": "Mens CWC Qualifiers Playoff",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-        "streams": [
-            {
-                "name": "ICC TV ENG - FHD",
-                "link": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797853869~acl=*%2Fchannel(vcg-01-ch-hd-06)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTixOUA%3D%3D~hmac=86c33e502b74033f9b1e47f608ae1213ffa4146e7b22b35ccc77ac4ad178b500/manifest.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-                "tokenApi": null
-            },
-            {
-                "name": "ICC TV NEP - FHD",
-                "link": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797853766~acl=*%2Fchannel(vcg-01-ch-hd-09)%2F*~id=96bc7139-3edd-47ca-8f83-cfabcae165c5~data=hdntl,QjtJTixOUA%3D%3D~hmac=1bbbf878112a917d6b368d3ff4007298345e7225f9d1b98b6b03709b5b6dd19a/manifest.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-                "tokenApi": null
-            }
-        ]
     }
 ]
