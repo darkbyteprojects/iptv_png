@@ -298,11 +298,12 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image"
         },
         "formats": [
-            "DAZN SPORTS - FHD",
             "FOX SPORTS FHD",
+            "FOX DEPORTES FHD",
+            "SPORT DIGITAL - FHD",
             "GHD SPORTS HD",
-            "HD SERVER ",
-            "CN SERVER HD"
+            "CN SERVER HD",
+            "HD SERVER "
         ],
         "id": 722,
         "image": "null",
@@ -311,13 +312,6 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "70553d934840c8b2c494c48a7cfeada1:36fb010eabc5a48be336262d989b5090",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbxenytzqs/out/v1/2a3c01f08f8342259fce84d7de6242bf/cenc.mpd",
-                "publish": 1,
-                "title": "DAZN SPORTS - FHD",
-                "type": 1
-            },
-            {
                 "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
                 "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
                 "publish": 1,
@@ -325,24 +319,38 @@
                 "type": 1
             },
             {
+                "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+                "publish": 1,
+                "title": "FOX DEPORTES FHD",
+                "type": 1
+            },
+            {
+                "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+                "publish": 1,
+                "title": "SPORT DIGITAL - FHD",
+                "type": 1
+            },
+            {
                 "api": "",
-                "link": "http://193.47.62.41/hls/EEEEAAAAAAQQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "link": "http://193.47.62.59/hls/kzzzA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live1080.nyxelledgepipeline.com/live/channel19.m3u8",
+                "link": "https://live05.yefpwmc.app/live/33982309_tsc.m3u8",
                 "publish": 1,
-                "title": "HD SERVER ",
+                "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
+                "link": "https://xoilac-bongdatructiep.io/truc-tiep/al-ahli-sc-vs-al-nassr-luc-2300-ngay-23-12-2026/link/3/",
                 "publish": 1,
-                "title": "CN SERVER HD",
+                "title": "HD SERVER ",
                 "type": 0
             }
         ],
