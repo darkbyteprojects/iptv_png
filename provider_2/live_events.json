@@ -756,7 +756,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
             "eventName": "SRI LANKA TOUR OF INDIA",
             "eventType": "",
-            "isHot": "1",
+            "isHot": 0,
             "startTime": "2026/12/24 13:30:19 +0000",
             "teamA": "IND",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
@@ -780,7 +780,7 @@
         ],
         "id": 11,
         "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/1024px-Flag_of_Pakistan.svg.png",
-        "isHot": 1,
+        "isHot": 0,
         "position": 100,
         "publish": 1,
         "resolved_streams": [
@@ -1612,7 +1612,8 @@
         },
         "formats": [
             "GHD SPORTS - HD",
-            "CN SERVER HD"
+            "CN SERVER HD",
+            "HD SERVER "
         ],
         "id": 1034,
         "image": "null",
@@ -1622,16 +1623,23 @@
         "resolved_streams": [
             {
                 "api": "",
-                "link": "http://193.47.62.41/hls/G555AAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "link": "http://193.47.62.41/hls/MMMMA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
                 "publish": 1,
                 "title": "GHD SPORTS - HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/16226575_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live1080.nyxelledgepipeline.com/live/channel18.m3u8",
+                "publish": 1,
+                "title": "HD SERVER ",
                 "type": 0
             }
         ],
@@ -1654,8 +1662,8 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/265830/image"
         },
         "formats": [
-            "GHD SPORTS HD",
-            "CN SERVER HD"
+            "CN SERVER HD",
+            "HD SERVER "
         ],
         "id": 1040,
         "image": "null",
@@ -1665,16 +1673,16 @@
         "resolved_streams": [
             {
                 "api": "",
-                "link": "http://193.47.62.41/hls/LTTTA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "link": "https://live05.gdidnxi.app/live/08552895_tsc.m3u8",
                 "publish": 1,
-                "title": "GHD SPORTS HD",
+                "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
+                "link": "https://live1080.nyxelledgepipeline.com/live/channel4.m3u8",
                 "publish": 1,
-                "title": "CN SERVER HD",
+                "title": "HD SERVER ",
                 "type": 0
             }
         ],
@@ -1684,13 +1692,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/24 13:15:09 +0000",
+            "endTime": "2026/12/26 14:10:01 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png",
             "eventName": "BIG BASH LEAGUE",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/24 08:15:03 +0000",
+            "startTime": "2026/12/26 07:05:56 +0000",
             "teamA": "BBL",
             "teamAFlag": "https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
             "teamB": "BBL",
