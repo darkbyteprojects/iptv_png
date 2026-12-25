@@ -596,7 +596,6 @@
                 "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null,
                 "tag": "CRICFY_SPORTZX_V1:50033:9e270669823d485b0957bc58"
             },
             {
@@ -604,7 +603,6 @@
                 "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null,
                 "tag": "CRICFY_SPORTZX_V1:50033:862154f5fbc66ec30d6d8c40"
             },
             {
@@ -612,23 +610,13 @@
                 "link": "http://103.209.196.22:84/feed1001/index.m3u8",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null,
                 "tag": "CRICFY_SPORTZX_V1:50033:b42028015f3aa58397d11813"
-            },
-            {
-                "name": "FANCODE [IND]",
-                "link": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-                "scheme": 0,
-                "api": null,
-                "tokenApi": null,
-                "tag": "CRICFY_SPORTZX_V1:50033:6ff6b7d3da4464b246a292dc"
             },
             {
                 "name": "T SPORTS BDIX",
                 "link": "http://103.16.24.4:8083/19.m3u8",
                 "scheme": 0,
                 "api": null,
-                "tokenApi": null,
                 "tag": "CRICFY_SPORTZX_V1:50033:43f4253415de3e9baf8da1c8"
             },
             {
@@ -1472,5 +1460,77 @@
                 "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
             }
         ]
+    },
+    {
+        "teamA": {
+            "name": "Seahawks",
+            "logo": "https://img.sofascore.com/api/v1/team/4430/image"
+        },
+        "teamB": {
+            "name": "Rams",
+            "logo": "https://img.sofascore.com/api/v1/team/4387/image"
+        },
+        "visible": true,
+        "date": "26/12/2026",
+        "time": "01:15:00",
+        "category": "American football",
+        "eventName": "NFL",
+        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "streams": [
+            {
+                "name": "Link 1",
+                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+            }
+        ],
+        "end_date": "26/12/2026",
+        "end_time": "04:45:00"
+    },
+    {
+        "teamA": {
+            "name": "Broncos",
+            "logo": "https://img.sofascore.com/api/v1/team/4418/image"
+        },
+        "teamB": {
+            "name": "Bills",
+            "logo": "https://img.sofascore.com/api/v1/team/4414/image"
+        },
+        "visible": true,
+        "date": "25/12/2026",
+        "time": "21:30:00",
+        "category": "American football",
+        "eventName": "NFL",
+        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "streams": [
+            {
+                "name": "Link 1",
+                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+            }
+        ],
+        "end_date": "26/12/2026",
+        "end_time": "01:00:00"
+    },
+    {
+        "teamA": {
+            "name": "Bears",
+            "logo": "https://img.sofascore.com/api/v1/team/4391/image"
+        },
+        "teamB": {
+            "name": "Packers",
+            "logo": "https://img.sofascore.com/api/v1/team/4420/image"
+        },
+        "visible": true,
+        "date": "25/12/2026",
+        "time": "18:00:00",
+        "category": "American football",
+        "eventName": "NFL",
+        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "streams": [
+            {
+                "name": "Link 1",
+                "link": "http://cricfy-tv.net/promo/cricfy-promo.m3u8"
+            }
+        ],
+        "end_date": "25/12/2026",
+        "end_time": "21:30:00"
     }
 ]
