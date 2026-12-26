@@ -265,10 +265,10 @@
         },
         "formats": [
             "Willow Cricbuzz AQ",
-            "FANCODE ENG - AQ",
-            "EUROSPORT ENG AQ",
-            "SKY CRICKET - AQ",
             "WILLOW ALT FHD",
+            "FANCODE ENG - AQ",
+            "SKY CRICKET - AQ",
+            "WILLOW SPORTS - FHD",
             "GHD SPORTS HD",
             "TAPMAD ENG - AQ",
             "A SPORTS - FHD"
@@ -1554,10 +1554,8 @@
         "formats": [
             "Willow Cricbuzz AQ",
             "EUROSPORT - FHD",
-            "TAPMAD ASIA AQ",
-            "Willow Cricbuzz HD",
-            "FANCODE ENG - FHD",
             "Willow CH2 AQ",
+            "TAPMAD ASIA AQ",
             "PTV SPORTS - FHD",
             "TEN SPORTS - FHD"
         ],
@@ -1568,8 +1566,8 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+                "api": "be9191d8038f8ef950d321b2e66b8ff4:50b3249bc78bf3e3e12cad256dd32a39",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cy7rslmbf4/out/v1/2bc64788c50048ce9e139f91ec5b2282/cenc.mpd",
                 "publish": 1,
                 "title": "Willow Cricbuzz AQ",
                 "type": 1
@@ -1582,32 +1580,18 @@
                 "type": 0
             },
             {
+                "api": "be9191d8038f8ef950d321b2e66b8ff4:50b3249bc78bf3e3e12cad256dd32a39",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cy7rslmbf4/out/v1/2bc64788c50048ce9e139f91ec5b2282/cenc.mpd",
+                "publish": 1,
+                "title": "Willow CH2 AQ",
+                "type": 1
+            },
+            {
                 "api": "",
                 "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
                 "publish": 1,
                 "title": "TAPMAD ASIA AQ",
                 "type": 0
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.41/hls/BBBBA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-                "publish": 1,
-                "title": "Willow Cricbuzz HD",
-                "type": 0
-            },
-            {
-                "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-                "publish": 1,
-                "title": "FANCODE ENG - FHD",
-                "type": 1
-            },
-            {
-                "api": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c",
-                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
-                "publish": 1,
-                "title": "Willow CH2 AQ",
-                "type": 1
             },
             {
                 "api": "",
@@ -1624,7 +1608,7 @@
                 "type": 0
             }
         ],
-        "slug": "bbl",
+        "slug": "bbl1",
         "title": "WBBL"
     },
     {
@@ -1696,5 +1680,40 @@
         ],
         "slug": "premier-league",
         "title": "Premier League"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/26 14:20:29 +0000",
+            "eventCat": "Cricket",
+            "eventLogo": "https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+            "eventName": "BIG BASH LEAGUE",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/26 10:10:23 +0000",
+            "teamA": "BBL",
+            "teamAFlag": "https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+            "teamB": "BBL",
+            "teamBFlag": "https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+        },
+        "formats": [
+            "WILLOW - FHD"
+        ],
+        "id": 1218,
+        "image": "null",
+        "isHot": 0,
+        "position": 348,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
+                "publish": 1,
+                "title": "WILLOW - FHD",
+                "type": 1
+            }
+        ],
+        "slug": "bbl2",
+        "title": "BBL2"
     }
 ]
