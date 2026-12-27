@@ -235,13 +235,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/27 08:30:38 +0000",
+            "endTime": "2026/12/28 08:00:28 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
             "eventName": "NEW ZEALAND TOUR OF AUSTRALIA",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/26 23:30:18 +0000",
+            "startTime": "2026/12/27 23:30:40 +0000",
             "teamA": "AUS",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
             "teamB": "NZ",
@@ -326,13 +326,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/27 16:40:28 +0000",
+            "endTime": "2026/12/28 19:00:26 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
             "eventName": "ENGLAND TOUR OF SOUTH AFRICA",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/27 08:00:19 +0000",
+            "startTime": "2026/12/28 08:00:20 +0000",
             "teamA": "SA",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
             "teamB": "ENG",
@@ -679,17 +679,17 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/27 20:30:51 +0000",
+            "endTime": "2027/01/03 17:55:21 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-            "eventName": "SRI LANKA TOUR OF INDIA",
+            "eventName": "One Day International",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/27 13:30:44 +0000",
+            "startTime": "2027/01/03 08:30:00 +0000",
             "teamA": "IND",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-            "teamB": "SL",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image"
+            "teamB": "ZIM",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/187745/image"
         },
         "formats": [
             "Willow Cricbuzz FHD",
@@ -1155,7 +1155,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
             "eventName": "Egyptian Premier League",
             "eventType": "",
-            "isHot": "1",
+            "isHot": 0,
             "startTime": "2026/12/27 18:00:00 +0000",
             "teamA": "Pyramids",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/175002/image",
@@ -1163,15 +1163,24 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/42368/image"
         },
         "formats": [
+            "GHD SPORTS HD",
             "CN SERVER HD",
-            "HD SERVER "
+            "HD SERVER ",
+            "FAST SERVER HD"
         ],
         "id": 1040,
         "image": "null",
-        "isHot": 1,
+        "isHot": 0,
         "position": 244,
         "publish": 1,
         "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.44/hls/RPPPAAAQQQQA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
             {
                 "api": "",
                 "link": "https://live05.gdidnxi.app/live/16226575_tsc.m3u8",
@@ -1185,6 +1194,13 @@
                 "publish": 1,
                 "title": "HD SERVER ",
                 "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4614781_gqzm.m3u8?auth_key=1798397137-0-0-a64244f73ed92d073ea6ccea5cd79b26&token=476e086e9f471f0a&device=4&platform=rrty",
+                "publish": 1,
+                "title": "FAST SERVER HD",
+                "type": 0
             }
         ],
         "slug": "egyptian-premier-league-2",
@@ -1193,13 +1209,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/27 13:30:16 +0000",
+            "endTime": "2026/12/28 13:30:11 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png",
             "eventName": "BIG BASH LEAGUE",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/27 08:15:10 +0000",
+            "startTime": "2026/12/28 08:15:59 +0000",
             "teamA": "BBL",
             "teamAFlag": "https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
             "teamB": "BBL",
@@ -1340,12 +1356,16 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image"
         },
         "formats": [
-            "SKY SPORTS EPL - FHD",
-            "SKY TOP EVENT - FHD",
-            "SKY SPORTS EPL - AQ",
-            "CN SERVER HD",
+            "NBC SPORTS FHD",
             "FUBO SPORTS FHD",
-            "HD SERVER "
+            "SKY SPORTS EPL - FHD",
+            "FUBO SPORTS ALT AQ",
+            "SKY SPORTS EPL - AQ",
+            "GHD SPORTS HD",
+            "HD SERVER ",
+            "CN SERVER HD",
+            "FAST SERVER HD",
+            "SKY MAIN EVENT HD"
         ],
         "id": 1217,
         "image": "null",
@@ -1354,6 +1374,20 @@
         "publish": 1,
         "resolved_streams": [
             {
+                "api": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+                "publish": 1,
+                "title": "NBC SPORTS FHD",
+                "type": 1
+            },
+            {
+                "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+                "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "FUBO SPORTS FHD",
+                "type": 1
+            },
+            {
                 "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
                 "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F149.0.0.0+Safari%2F537.36",
                 "publish": 1,
@@ -1361,10 +1395,10 @@
                 "type": 1
             },
             {
-                "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dg9oi3org7/out/v1/e75b690762ba4c4ca72bf30703a4473e/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F151.0.0.0+Safari%2F537.36",
+                "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F149.0.0.0+Safari%2F537.36",
                 "publish": 1,
-                "title": "SKY TOP EVENT - FHD",
+                "title": "FUBO SPORTS ALT AQ",
                 "type": 1
             },
             {
@@ -1376,23 +1410,37 @@
             },
             {
                 "api": "",
-                "link": "https://live05.gdidnxi.app/live/33982309_tsc.m3u8",
+                "link": "http://193.47.62.41/hls/PPPPCA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
                 "publish": 1,
-                "title": "CN SERVER HD",
+                "title": "GHD SPORTS HD",
                 "type": 0
-            },
-            {
-                "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
-                "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F149.0.0.0+Safari%2F537.36",
-                "publish": 1,
-                "title": "FUBO SPORTS FHD",
-                "type": 1
             },
             {
                 "api": "",
                 "link": "https://live1080.nyxelledgepipeline.com/live/channel1.m3u8",
                 "publish": 1,
                 "title": "HD SERVER ",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.gdidnxi.app/live/33982309_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558701_gqzm.m3u8?auth_key=1798401309-0-0-b90077b24421e9f3d695076dda36f757&token=958ee0fb09f3f7cb&device=4&platform=rrty",
+                "publish": 1,
+                "title": "FAST SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://hls.xyzstreams.rw/skymain2/mono.ts.m3u8|Referer=https://xyzstreams.space/embed?skymain2&Origin=https://xyzstreams.space&User-Agent=Mozilla/5.0 (Linux; Android 16; 24117RN76G Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/159.0.8154.107 Mobile Safari/537.36&sec-ch-ua=\"Android WebView\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"&sec-ch-ua-mobile=?1&sec-ch-ua-platform=\"Android\"&x-token=aa7bcdde0478d6ee5331060325ceb0bf&Accept=*/*&Access-Control-Request-Method=GET&Access-Control-Request-Headers=x-token&Sec-Fetch-Mode=cors",
+                "publish": 1,
+                "title": "SKY MAIN EVENT HD",
                 "type": 0
             }
         ],
