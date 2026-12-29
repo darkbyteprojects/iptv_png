@@ -434,7 +434,17 @@
         "category": "Football",
         "eventName": "Indian Super League",
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "streams": []
+        "streams": [
+            {
+                "link": "https://rtsplays.com/promo/promo.m3u8",
+                "scheme": 0,
+                "api": null,
+                "tokenApi": null,
+                "linkName": "🔴 Watch on Official App",
+                "audio": "pronull",
+                "secureDecoderEnabled": false
+            }
+        ]
     },
     {
         "teamA": {
@@ -487,8 +497,8 @@
         },
         "visible": true,
         "priority": -1,
-        "date": "29/12/2026",
-        "time": "08:00:00",
+        "date": "03/01/2027",
+        "time": "08:30:00",
         "category": "Cricket",
         "eventName": "Basil D'Oliveira Trophy",
         "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
@@ -1241,65 +1251,5 @@
         ],
         "end_date": "30/12/2026",
         "end_time": "21:50:00"
-    },
-    {
-        "teamA": {
-            "name": "HUR",
-            "logo": "https://img.sofascore.com/api/v1/team/187759/image"
-        },
-        "teamB": {
-            "name": "STA",
-            "logo": "https://img.sofascore.com/api/v1/team/187762/image"
-        },
-        "visible": true,
-        "date": "29/12/2026",
-        "time": "08:15:00",
-        "category": "Cricket",
-        "eventName": "Big Bash League",
-        "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "streams": [
-            {
-                "name": "WILLOW FHD",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342",
-                "tag": "CRICFY_SPORTZX_V1:50007:500d1c2b5d032593c18289b5"
-            },
-            {
-                "name": "WILLOW ALT",
-                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "scheme": 0,
-                "api": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342",
-                "tag": "CRICFY_SPORTZX_V1:50007:ba48b2987544e78ba2aac111"
-            },
-            {
-                "name": "TEN SPORTS HD",
-                "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50007:49d4358348a1c20cdeb94f72"
-            },
-            {
-                "name": "PTV SPORTS HD",
-                "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50007:75589d810bc7b742c37457ee"
-            },
-            {
-                "name": "EUROSPORT HD",
-                "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50007:50b72546045066bcbe3340db"
-            },
-            {
-                "name": "TAPMAD FHD",
-                "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|Referer=https://tapmad.com/",
-                "scheme": 0,
-                "api": null,
-                "tag": "CRICFY_SPORTZX_V1:50007:c0ead20e08260477977ccf7f"
-            }
-        ]
     }
 ]
