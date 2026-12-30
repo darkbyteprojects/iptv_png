@@ -74,7 +74,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2027/01/02 12:30:00 +0000",
             "teamA": "Brighton",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/30/image",
@@ -92,7 +92,7 @@
         ],
         "id": 748,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 2,
         "publish": 1,
         "resolved_streams": [
@@ -226,10 +226,11 @@
         "formats": [
             "Willow Cricbuzz FHD",
             "Willow CH2 FHD",
-            "GHD SPORTS HD",
             "WILLOW SPORTS - FHD",
             "SKY CRICKET AQ",
-            "A SPORTS AQ"
+            "A SPORTS AQ",
+            "HOTSTAR HIN AQ (IN IP)",
+            "HOTSTAR ENG AQ (IN IP)"
         ],
         "id": 12,
         "image": "https://pbs.twimg.com/profile_images/1827910983777730560/knWyRPzn_400x400.jpg",
@@ -238,25 +239,18 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
+                "api": "31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd",
                 "publish": 1,
                 "title": "Willow Cricbuzz FHD",
                 "type": 1
             },
             {
-                "api": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681",
-                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
+                "api": "31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd",
                 "publish": 1,
                 "title": "Willow CH2 FHD",
                 "type": 1
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.44/hls/55666.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
             },
             {
                 "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
@@ -278,6 +272,20 @@
                 "publish": 1,
                 "title": "A SPORTS AQ",
                 "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730436~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=R22fj57S4aVSjfvZqS36Hq-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=c5465d0f05c44972ec9b050ddcf4bd5cbefa1e7db6dd650fb17228b561e1522b",
+                "publish": 1,
+                "title": "HOTSTAR HIN AQ (IN IP)",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730440~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=ZHU76kcQJmTtSSUVKPGuRF-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=8d27933f5c78dea9c57bd4894300766663a2b45e3f88918db45298b25dae9365",
+                "publish": 1,
+                "title": "HOTSTAR ENG AQ (IN IP)",
+                "type": 0
             }
         ],
         "slug": "live2-ind-wi",
@@ -286,13 +294,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/30 08:00:34 +0000",
+            "endTime": "2027/01/04 08:00:02 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
             "eventName": "NEW ZEALAND TOUR OF AUSTRALIA",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/29 23:30:28 +0000",
+            "startTime": "2027/01/03 23:30:55 +0000",
             "teamA": "AUS",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
             "teamB": "NZ",
@@ -766,12 +774,9 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/50/image"
         },
         "formats": [
-            "FUBO SPORTS - FHD",
-            "SKY SPORT TOP - FHD",
-            "GHD SPORTS HD",
+            "Sky Sports Tennis - AQ",
             "CN SERVER HD",
-            "HD SERVER ",
-            "FAST SERVER HD"
+            "HD SERVER "
         ],
         "id": 747,
         "image": "null",
@@ -780,45 +785,24 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "94c3a67072b83ba8d534b07a02847522:0f72e415a5937a8002dff48309d8f40f",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmtva6tka0/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
-                "publish": 1,
-                "title": "FUBO SPORTS - FHD",
-                "type": 1
-            },
-            {
-                "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "publish": 1,
-                "title": "SKY SPORT TOP - FHD",
-                "type": 1
-            },
-            {
                 "api": "",
-                "link": "http://193.47.62.50/hls/N333A.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "link": "https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=8W3-qi6L4hzOhynVnQ1rXw&e=2075285627&scheme=https|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
                 "publish": 1,
-                "title": "GHD SPORTS HD",
+                "title": "Sky Sports Tennis - AQ",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.gdidnxi.app/live/07428422_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/88508431_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live1080.nyxelledgepipeline.com/live/channel6.m3u8",
+                "link": "https://xoilac-bongdatructiep.com/truc-tiep/coventry-city-vs-brentford-luc-0230-ngay-31-12-2026/link/3/",
                 "publish": 1,
                 "title": "HD SERVER ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558704_gqzm.m3u8?auth_key=1798300747-0-0-1987c7eea235b11ad7312ed73ea2c156&token=103f4c919a5e930d&device=4&platform=rrty",
-                "publish": 1,
-                "title": "FAST SERVER HD",
                 "type": 0
             }
         ],
@@ -841,12 +825,9 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image"
         },
         "formats": [
-            "FUBO SPORTS - FHD",
-            "SKY SPORTS MIX - AQ",
-            "GHD SPORTS HD",
+            "Sky Sports Golf - AQ",
             "CN SERVER HD",
-            "HD SERVER ",
-            "FAST SERVER HD"
+            "HD SERVER "
         ],
         "id": 751,
         "image": "null",
@@ -855,45 +836,24 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
-                "publish": 1,
-                "title": "FUBO SPORTS - FHD",
-                "type": 1
-            },
-            {
-                "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F149.0.0.0+Safari%2F537.36",
-                "publish": 1,
-                "title": "SKY SPORTS MIX - AQ",
-                "type": 1
-            },
-            {
                 "api": "",
-                "link": "http://193.47.62.44/hls/N333AA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "link": "https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8?s=OD427JJqDb7a7g-aJV-kNw&e=2075285629&scheme=https|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
                 "publish": 1,
-                "title": "GHD SPORTS HD",
+                "title": "Sky Sports Golf - AQ",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.gdidnxi.app/live/08552895_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/97885009_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://xoilac-bongdatructiep.lol/truc-tiep/fulham-vs-brighton-luc-2200-ngay-26-12-2026/link/3/",
+                "link": "https://xoilac-bongdatructiep.com/truc-tiep/crystal-palace-vs-afc-bournemouth-luc-0230-ngay-31-12-2026/link/3/",
                 "publish": 1,
                 "title": "HD SERVER ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558826_gqzm.m3u8?auth_key=1798300748-0-0-38b2de76bda0411e3f27eb048dc5c1b9&token=5215af438f49abb8&device=4&platform=rrty",
-                "publish": 1,
-                "title": "FAST SERVER HD",
                 "type": 0
             }
         ],
@@ -1117,7 +1077,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
             "eventName": "LaLiga",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2027/01/02 20:00:00 +0000",
             "teamA": "Espanyol",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/2814/image",
@@ -1133,7 +1093,7 @@
         ],
         "id": 757,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 28,
         "publish": 1,
         "resolved_streams": [
@@ -1583,7 +1543,6 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/190328/image"
         },
         "formats": [
-            "GHD SPORTS HD",
             "HD SERVER ",
             "CN SERVER HD"
         ],
@@ -1595,21 +1554,14 @@
         "resolved_streams": [
             {
                 "api": "",
-                "link": "http://193.47.62.41/hls/FRRRAA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live1080.nyxelledgepipeline.com/live/channel3.m3u8",
+                "link": "https://live1080.nyxelledgepipeline.com/live/channel8.m3u8",
                 "publish": 1,
                 "title": "HD SERVER ",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.gdidnxi.app/live/07808742_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/99121525_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
@@ -1903,7 +1855,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2026/12/30 19:30:00 +0000",
             "teamA": "Fulham",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/43/image",
@@ -1911,49 +1863,33 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image"
         },
         "formats": [
-            "FUBO SPORTS - FHD",
-            "SKY SPORT PL - FHD",
-            "GHD SPORTS HD",
+            "Nova Sports Greece AQ",
             "CN SERVER HD",
             "HD SERVER "
         ],
         "id": 749,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 57,
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "73a998b36bfb6837c7e9a4881703f4e2:4d8c2ade1b96c86bb5a5c3d8c562ebd2",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59wbkak6fy/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
+                "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                "link": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
                 "publish": 1,
-                "title": "FUBO SPORTS - FHD",
-                "type": 1
-            },
-            {
-                "api": "8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd",
-                "publish": 1,
-                "title": "SKY SPORT PL - FHD",
+                "title": "Nova Sports Greece AQ",
                 "type": 1
             },
             {
                 "api": "",
-                "link": "http://193.47.62.44/hls/N333AAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.gdidnxi.app/live/79665343_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/07428422_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8",
+                "link": "https://xoilac-bongdatructiep.com/truc-tiep/fulham-vs-arsenal-luc-0230-ngay-31-12-2026/link/1/",
                 "publish": 1,
                 "title": "HD SERVER ",
                 "type": 0
@@ -1970,7 +1906,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2026/12/30 19:30:00 +0000",
             "teamA": "Man Utd",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
@@ -1978,32 +1914,15 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image"
         },
         "formats": [
-            "FUBO SPORTS - FHD",
-            "GHD SPORTS HD",
             "CN SERVER HD",
-            "HD SERVER ",
-            "FAST SERVER HD"
+            "HD SERVER "
         ],
         "id": 750,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 58,
         "publish": 1,
         "resolved_streams": [
-            {
-                "api": "3d43caebbcf1955df3349a72ff957212:19633621b98109c42cdcf82f56ef3b25",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeqazcoofp/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
-                "publish": 1,
-                "title": "FUBO SPORTS - FHD",
-                "type": 1
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.55/hls/N333AAAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
             {
                 "api": "",
                 "link": "https://live05.gdidnxi.app/live/33982309_tsc.m3u8",
@@ -2013,16 +1932,9 @@
             },
             {
                 "api": "",
-                "link": "https://live1080.nyxelledgepipeline.com/live/channel1.m3u8",
+                "link": "https://xoilac-bongdatructiep.com/truc-tiep/manchester-united-vs-sunderland-luc-0230-ngay-31-12-2026/link/1/",
                 "publish": 1,
                 "title": "HD SERVER ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558722_gqzm.m3u8?auth_key=1798297487-0-0-6ffa9132cc0b2e3520beab25bf6716a4&token=3f55d82f954ff476&device=4&platform=rrty",
-                "publish": 1,
-                "title": "FAST SERVER HD",
                 "type": 0
             }
         ],
@@ -2160,14 +2072,8 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image"
         },
         "formats": [
-            "FUBO SPORTS - AQ",
-            "SKY SPORTS EPL - FHD",
-            "SKY SPORTS EPL - AQ",
-            "GHD SPORTS HD",
-            "SKY SPORTS EPL SD",
-            "HD SERVER ",
             "CN SERVER HD",
-            "FAST SERVER HD"
+            "HD SERVER "
         ],
         "id": 752,
         "image": "null",
@@ -2176,59 +2082,17 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "73329c109c07e0c01a93a957d481b901:4afe000e122fa45a4ef8656401cf379b",
-                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ws1cfg2j3a/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
-                "publish": 1,
-                "title": "FUBO SPORTS - AQ",
-                "type": 1
-            },
-            {
-                "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
-                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F149.0.0.0+Safari%2F537.36",
-                "publish": 1,
-                "title": "SKY SPORTS EPL - FHD",
-                "type": 1
-            },
-            {
                 "api": "",
-                "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0mpd",
-                "publish": 1,
-                "title": "SKY SPORTS EPL - AQ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.44/hls/HJJJ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://chatgpt.hereisman.net/playlist/63427/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-                "publish": 1,
-                "title": "SKY SPORTS EPL SD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live1080.nyxelledgepipeline.com/live/channel1.m3u8",
-                "publish": 1,
-                "title": "HD SERVER ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.gdidnxi.app/live/33982309_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/14707124_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558710_gqzm.m3u8?auth_key=1798309123-0-0-b53b51403578182637655e2b34d3081c&token=d289d5e2c19f2d53&device=4&platform=rrty",
+                "link": "https://xoilac-bongdatructiep.com/truc-tiep/newcastle-united-vs-nottingham-forest-luc-0230-ngay-31-12-2026/",
                 "publish": 1,
-                "title": "FAST SERVER HD",
+                "title": "HD SERVER ",
                 "type": 0
             }
         ],
@@ -2243,7 +2107,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2026/12/30 20:15:00 +0000",
             "teamA": "Aston Villa",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
@@ -2255,18 +2119,12 @@
             "NBC SPORTS FHD",
             "SKY SPORTS EPL - FHD",
             "SKY SPORTS EPL - AQ",
-            "FUBO SPORTS HD",
-            "SKY MAIN HD",
-            "NBC SPORTS HD",
-            "BEIN ARABIC HD",
             "CN SERVER HD",
-            "HD SERVER ",
-            "FAST SERVER HD",
-            "GHD SPORTS HD"
+            "HD SERVER "
         ],
         "id": 753,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 115,
         "publish": 1,
         "resolved_streams": [
@@ -2300,58 +2158,16 @@
             },
             {
                 "api": "",
-                "link": "https://chatgpt.hereisman.net/playlist/63433/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-                "publish": 1,
-                "title": "FUBO SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://us-xyz.work.gd/skymain2/mono.ts.m3u8|Referer=https://xyzstreams.space/embed?skymain2&Origin=https://xyzstreams.space&User-Agent=Mozilla/5.0 (Linux; Android 16; 24117RN76G Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/159.0.8154.107 Mobile Safari/537.36&Access-Control-Request-Method=GET&Access-Control-Request-Headers=x-token&Sec-Fetch-Mode=cors&sec-ch-ua=\"Android WebView\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"&sec-ch-ua-mobile=?1&Accept=*/*&sec-ch-ua-platform=\"Android\"&x-token=ddd57f7cf6d015574d351b47a165ac52",
-                "publish": 1,
-                "title": "SKY MAIN HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://us-xyz.work.gd/nbc/mono.ts.m3u8|Referer=https://xyzstreams.space/embed?nbc&Origin=https://xyzstreams.space&User-Agent=Mozilla/5.0 (Linux; Android 16; 24117RN76G Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/159.0.8154.107 Mobile Safari/537.36&Access-Control-Request-Method=GET&Access-Control-Request-Headers=x-token&Sec-Fetch-Mode=cors&sec-ch-ua=\"Android WebView\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"&sec-ch-ua-mobile=?1&Accept=*/*&sec-ch-ua-platform=\"Android\"&x-token=ddd57f7cf6d015574d351b47a165ac52",
-                "publish": 1,
-                "title": "NBC SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
-                "publish": 1,
-                "title": "BEIN ARABIC HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.gdidnxi.app/live/08552895_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/79665343_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live1080.nyxelledgepipeline.com/live/channel1.m3u8",
+                "link": "https://xoilac-bongdatructiep.com/truc-tiep/aston-villa-vs-liverpool-luc-0315-ngay-31-12-2026/link/1/",
                 "publish": 1,
                 "title": "HD SERVER ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558720_gqzm.m3u8?auth_key=1798318145-0-0-931d16152dcf16726e246a881768b308&token=6b9a2ddabd87bb7b&device=4&platform=rrty",
-                "publish": 1,
-                "title": "FAST SERVER HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.55/hls/HJJJA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
                 "type": 0
             }
         ],
@@ -2366,7 +2182,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
             "eventName": "LaLiga",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2027/01/03 15:15:00 +0000",
             "teamA": "Real Madrid",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/2829/image",
@@ -2385,7 +2201,7 @@
         ],
         "id": 768,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 116,
         "publish": 1,
         "resolved_streams": [
@@ -2465,14 +2281,9 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image"
         },
         "formats": [
-            "SKY SPORTS EPL - FHD",
-            "SKY SPORT TOP - FHD",
-            "USA NETWORK HD",
-            "SKY SPORTS EPL - AQ",
-            "GHD SPORTS HD",
+            "SKY SPORTS CRICKET - AQ",
             "CN SERVER HD",
-            "HD SERVER ",
-            "FAST SERVER HD"
+            "HD SERVER "
         ],
         "id": 777,
         "image": "null",
@@ -2481,59 +2292,24 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
-                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F149.0.0.0+Safari%2F537.36",
-                "publish": 1,
-                "title": "SKY SPORTS EPL - FHD",
-                "type": 1
-            },
-            {
-                "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                "publish": 1,
-                "title": "SKY SPORT TOP - FHD",
-                "type": 1
-            },
-            {
                 "api": "",
-                "link": "https://chatgpt.hereisman.net/playlist/63467/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F141.0.0.0+Safari%2F537.36+Edg%2F141.0.0.0",
                 "publish": 1,
-                "title": "USA NETWORK HD",
+                "title": "SKY SPORTS CRICKET - AQ",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0mpd",
-                "publish": 1,
-                "title": "SKY SPORTS EPL - AQ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "http://193.47.62.55/hls/PPPP.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.gdidnxi.app/live/33982309_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/16226575_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://xoilac-bongdatructiep.cc/truc-tiep/coventry-city-vs-chelsea-luc-2100-ngay-27-12-2026/",
+                "link": "https://xoilac-bongdatructiep.com/truc-tiep/ipswich-town-vs-chelsea-luc-0315-ngay-31-12-2026/link/1/",
                 "publish": 1,
                 "title": "HD SERVER ",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798383489-0-0-8c67263bbf4c0e1c45feb749b8fa31d5&token=4467c67a7e06bce4&device=4&platform=rrty",
-                "publish": 1,
-                "title": "FAST SERVER HD",
                 "type": 0
             }
         ],
@@ -3188,7 +2964,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2027/01/02 15:00:00 +0000",
             "teamA": "Arsenal",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
@@ -3203,7 +2979,7 @@
         ],
         "id": 806,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 139,
         "publish": 1,
         "resolved_streams": [
@@ -3741,13 +3517,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/30 13:30:27 +0000",
+            "endTime": "2026/12/31 13:30:53 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png",
             "eventName": "BIG BASH LEAGUE",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/30 08:15:21 +0000",
+            "startTime": "2026/12/31 08:15:48 +0000",
             "teamA": "BBL",
             "teamAFlag": "https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
             "teamB": "BBL",
@@ -3963,7 +3739,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2027/01/02 15:00:00 +0000",
             "teamA": "Liverpool",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
@@ -3975,7 +3751,7 @@
         ],
         "id": 1221,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 351,
         "publish": 1,
         "resolved_streams": [
@@ -4229,7 +4005,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2027/01/03 14:00:00 +0000",
             "teamA": "Chelsea",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
@@ -4241,7 +4017,7 @@
         ],
         "id": 1225,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 355,
         "publish": 1,
         "resolved_streams": [
@@ -4264,7 +4040,7 @@
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
             "eventName": "Premier League",
             "eventType": "",
-            "isHot": "0",
+            "isHot": 1,
             "startTime": "2027/01/03 16:30:00 +0000",
             "teamA": "Man City",
             "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
@@ -4276,7 +4052,7 @@
         ],
         "id": 1226,
         "image": "null",
-        "isHot": 0,
+        "isHot": 1,
         "position": 356,
         "publish": 1,
         "resolved_streams": [
