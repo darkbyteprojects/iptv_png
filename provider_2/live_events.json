@@ -211,6 +211,105 @@
     {
         "cat": "Live Events",
         "eventInfo": {
+            "endTime": "2027/01/01 17:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "eventName": "League One",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 15:00:00 +0000",
+            "teamA": "Barnsley",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/23/image",
+            "teamB": "Notts County",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/56/image"
+        },
+        "formats": [
+            "PARAMOUNT+ - AQ",
+            "beIN SPORTS - FHD",
+            "SKY SPORTS EPL - FHD",
+            "CBS SPORTS - AQ",
+            "NOVA SPORTS - AQ",
+            "SKY SPORTS EPL - AQ",
+            "GHD SPORTS HD",
+            "CN SERVER HD",
+            "HD SERVER "
+        ],
+        "id": 982,
+        "image": "null",
+        "isHot": 0,
+        "position": 8,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "8de63169a27f710505a3147c9b653f8f:d821c22f5902f458b0ab64eeab3a2b76",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7hm1wghz7f/out/v1/507085484d8446a4b82f797602db49db/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
+            {
+                "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+                "publish": 1,
+                "title": "beIN SPORTS - FHD",
+                "type": 1
+            },
+            {
+                "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "SKY SPORTS EPL - FHD",
+                "type": 1
+            },
+            {
+                "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+                "publish": 1,
+                "title": "CBS SPORTS - AQ",
+                "type": 1
+            },
+            {
+                "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                "link": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+                "publish": 1,
+                "title": "NOVA SPORTS - AQ",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0mpd",
+                "publish": 1,
+                "title": "SKY SPORTS EPL - AQ",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/JDDD.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.yefpwmc.app/live/14707124_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+                "publish": 1,
+                "title": "HD SERVER ",
+                "type": 0
+            }
+        ],
+        "slug": "efl_cup1",
+        "title": "English Carabao Cup1"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
             "endTime": "2027/01/04 08:00:02 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
@@ -431,9 +530,6 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image"
         },
         "formats": [
-            "FOX SPORTS FHD",
-            "FOX DEPORTES FHD",
-            "SPORT DIGITAL - FHD",
             "GHD SPORTS HD",
             "CN SERVER HD",
             "HD SERVER "
@@ -445,43 +541,22 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-                "publish": 1,
-                "title": "FOX SPORTS FHD",
-                "type": 1
-            },
-            {
-                "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-                "publish": 1,
-                "title": "FOX DEPORTES FHD",
-                "type": 1
-            },
-            {
-                "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-                "publish": 1,
-                "title": "SPORT DIGITAL - FHD",
-                "type": 1
-            },
-            {
                 "api": "",
-                "link": "http://193.47.62.59/hls/kzzzA.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "link": "http://193.47.62.41/hls/F777AAAQAQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.yefpwmc.app/live/33982309_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/14830711_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://xoilac-bongdatructiep.io/truc-tiep/al-ahli-sc-vs-al-nassr-luc-2300-ngay-23-12-2026/link/3/",
+                "link": "https://live1080.nyxelledgepipeline.com/live/channel15.m3u8",
                 "publish": 1,
                 "title": "HD SERVER ",
                 "type": 0
@@ -506,8 +581,6 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image"
         },
         "formats": [
-            "FOX SPORTS FHD",
-            "FOX DEPORTES FHD",
             "GHD SPORTS HD",
             "HD SERVER ",
             "CN SERVER HD"
@@ -519,36 +592,22 @@
         "publish": 1,
         "resolved_streams": [
             {
-                "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-                "publish": 1,
-                "title": "FOX SPORTS FHD",
-                "type": 1
-            },
-            {
-                "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-                "publish": 1,
-                "title": "FOX DEPORTES FHD",
-                "type": 1
-            },
-            {
                 "api": "",
-                "link": "http://193.47.62.44/hls/DIIIIAAAQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "link": "http://193.47.62.41/hls/S777.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
                 "publish": 1,
                 "title": "GHD SPORTS HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live1080.nyxelledgepipeline.com/live/channel18.m3u8",
+                "link": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8",
                 "publish": 1,
                 "title": "HD SERVER ",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live05.yefpwmc.app/live/79665343_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/33982309_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
@@ -573,7 +632,6 @@
             "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image"
         },
         "formats": [
-            "GHD SPORTS HD",
             "CN SERVER HD",
             "HD SERVER "
         ],
@@ -585,21 +643,14 @@
         "resolved_streams": [
             {
                 "api": "",
-                "link": "http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            },
-            {
-                "api": "",
-                "link": "https://live05.yefpwmc.app/live/87379114_tsc.m3u8",
+                "link": "https://live05.gdidnxi.app/live/16226575_tsc.m3u8",
                 "publish": 1,
                 "title": "CN SERVER HD",
                 "type": 0
             },
             {
                 "api": "",
-                "link": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8",
+                "link": "https://live1080.nyxelledgepipeline.com/live/channel18.m3u8",
                 "publish": 1,
                 "title": "HD SERVER ",
                 "type": 0
@@ -883,6 +934,84 @@
         ],
         "slug": "laliga4",
         "title": "Spanish LALIGA5"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 10:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+            "eventName": "A-League Men",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 08:00:00 +0000",
+            "teamA": "Western Sydney",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/72926/image",
+            "teamB": "Macarthur",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image"
+        },
+        "formats": [
+            "ICC TV ENG AQ"
+        ],
+        "id": 759,
+        "image": "null",
+        "isHot": 0,
+        "position": 29,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"mGn4BLoY1-UIy_94GCkiHA\",\"kid\":\"Ob0wLN7tNxCon7AE0jKrZw\"}],\"type\":\"temporary\"}",
+                "link": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797865476~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3a354b56a503b58168d7e901af0fec227bfdd3a57bc687c11695348ee64d81f7/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4&|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A162.0%29+Gecko%2F20100101+Firefox%2F162.0&Referer=https%3A%2F%2Fwww.icc-cricket.com%2F&Origin=https%3A%2F%2Fwww.icc-cricket.com",
+                "publish": 1,
+                "title": "ICC TV ENG AQ",
+                "type": 1
+            }
+        ],
+        "slug": "icc-women2",
+        "title": "warmup2"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/02 06:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+            "eventName": "A-League Men",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/02 04:00:00 +0000",
+            "teamA": "Wellington",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
+            "teamB": "Newcastle Jets",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image"
+        },
+        "formats": [
+            "ICC TV ENG AQ",
+            "ICC TV NEP AQ"
+        ],
+        "id": 760,
+        "image": "null",
+        "isHot": 0,
+        "position": 30,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"mGn4BLoY1-UIy_94GCkiHA\",\"kid\":\"Ob0wLN7tNxCon7AE0jKrZw\"}],\"type\":\"temporary\"}",
+                "link": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797865476~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3a354b56a503b58168d7e901af0fec227bfdd3a57bc687c11695348ee64d81f7/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4&|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A162.0%29+Gecko%2F20100101+Firefox%2F162.0&Referer=https%3A%2F%2Fwww.icc-cricket.com%2F&Origin=https%3A%2F%2Fwww.icc-cricket.com",
+                "publish": 1,
+                "title": "ICC TV ENG AQ",
+                "type": 1
+            },
+            {
+                "api": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"mGn4BLoY1-UIy_94GCkiHA\",\"kid\":\"Ob0wLN7tNxCon7AE0jKrZw\"}],\"type\":\"temporary\"}",
+                "link": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797864568~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=abe6eaccec50a848f4a72af9f6a4b78c4e9b863662e09c06b4e70ee161a2e664/manifest.mpd?vcfilter=a1bd8ec3-2823-41d6-b043-bb484d508b48&|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A162.0%29+Gecko%2F20100101+Firefox%2F162.0&Referer=https%3A%2F%2Fwww.icc-cricket.com%2F&Origin=https%3A%2F%2Fwww.icc-cricket.com",
+                "publish": 1,
+                "title": "ICC TV NEP AQ",
+                "type": 1
+            }
+        ],
+        "slug": "icc-women3",
+        "title": "warmup3"
     },
     {
         "cat": "Live Events",
@@ -1383,13 +1512,13 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/31 05:50:10 +0000",
+            "endTime": "2027/01/07 05:39:30 +0000",
             "eventCat": "WWE",
             "eventLogo": "https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png",
             "eventName": "AEW Dynamite",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/31 01:00:05 +0000",
+            "startTime": "2027/01/07 01:00:24 +0000",
             "teamA": "AEW",
             "teamAFlag": "https://cdn.wrestlingheadlines.com/wp-content/uploads/2024/06/01-wwe-aew-840x473.jpg",
             "teamB": "AEW",
@@ -1547,41 +1676,6 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/18 22:30:00 +0000",
-            "eventCat": "Football",
-            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1139/image/dark",
-            "eventName": "Première Ligue, Féminine",
-            "eventType": "",
-            "isHot": "0",
-            "startTime": "2026/12/18 20:00:00 +0000",
-            "teamA": "Marseille",
-            "teamAFlag": "https://img.sofascore.com/api/v1/team/231972/image",
-            "teamB": "Montpellier",
-            "teamBFlag": "https://img.sofascore.com/api/v1/team/36701/image"
-        },
-        "formats": [
-            "GHD SPORTS HD"
-        ],
-        "id": 1060,
-        "image": "null",
-        "isHot": 0,
-        "position": 81,
-        "publish": 1,
-        "resolved_streams": [
-            {
-                "api": "",
-                "link": "http://193.47.62.48/hls/J555AAQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
-                "publish": 1,
-                "title": "GHD SPORTS HD",
-                "type": 0
-            }
-        ],
-        "slug": "french-premiere-ligue1",
-        "title": "French Premiere Ligue1"
-    },
-    {
-        "cat": "Live Events",
-        "eventInfo": {
             "endTime": "2027/01/03 17:55:21 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
@@ -1693,6 +1787,199 @@
         ],
         "slug": "live1-ind-sl",
         "title": "live1"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 15:20:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+            "eventName": "Saudi Pro League",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 12:50:00 +0000",
+            "teamA": "Abha",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/168090/image",
+            "teamB": "Al-Fateh",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/56023/image"
+        },
+        "formats": [
+            "GHD SPORTS HD",
+            "CN SERVER HD"
+        ],
+        "id": 744,
+        "image": "null",
+        "isHot": 0,
+        "position": 111,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/DJJJAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.gdidnxi.app/live/75748097_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            }
+        ],
+        "slug": "saudi-pro-leauge4",
+        "title": "Saudi Pro League4"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 16:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+            "eventName": "Saudi Pro League",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 14:00:00 +0000",
+            "teamA": "Neom",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
+            "teamB": "Al-Ahli",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image"
+        },
+        "formats": [
+            "FOX SPORTS FHD",
+            "FOX DEPORTES FHD",
+            "SPORT DIGITAL FUSSBALL - AQ",
+            "GHD SPORTS HD",
+            "HD SERVER ",
+            "CN SERVER HD"
+        ],
+        "id": 745,
+        "image": "null",
+        "isHot": 0,
+        "position": 112,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
+                "publish": 1,
+                "title": "FOX SPORTS FHD",
+                "type": 1
+            },
+            {
+                "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+                "publish": 1,
+                "title": "FOX DEPORTES FHD",
+                "type": 1
+            },
+            {
+                "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F150.0.0.0+Safari%2F537.36+Edg%2F150.0.0.0&Origin=https%3A%2F%2Famazon.com",
+                "publish": 1,
+                "title": "SPORT DIGITAL FUSSBALL - AQ",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/HIIIIA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel15.m3u8",
+                "publish": 1,
+                "title": "HD SERVER ",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            }
+        ],
+        "slug": "saudi-pro-leauge5",
+        "title": "Saudi Pro League5"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 19:00:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+            "eventName": "Saudi Pro League",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 16:30:00 +0000",
+            "teamA": "Al-Nassr",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+            "teamB": "Al-Hilal",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image"
+        },
+        "formats": [
+            "FOX DEPORTES - AQ",
+            "SPORTV BR - AQ",
+            "SPORT DIGITAL - AQ",
+            "TAPMAD - AQ",
+            "GHD SPORTS HD",
+            "FOX SOCCER+ HD"
+        ],
+        "id": 746,
+        "image": "null",
+        "isHot": 0,
+        "position": 113,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "FOX DEPORTES - AQ",
+                "type": 1
+            },
+            {
+                "api": "902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3",
+                "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
+                "publish": 1,
+                "title": "SPORTV BR - AQ",
+                "type": 1
+            },
+            {
+                "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+                "publish": 1,
+                "title": "SPORT DIGITAL - AQ",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+                "publish": 1,
+                "title": "TAPMAD - AQ",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.44/hls/J000AAAAQQQ.m3u8|referer=http://www.fawanews.sc/&origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://chatgpt.hereisman.net/playlist/62385/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net",
+                "publish": 1,
+                "title": "FOX SOCCER+ HD",
+                "type": 0
+            }
+        ],
+        "slug": "saudi-pro-leauge6",
+        "title": "Saudi Pro League6"
     },
     {
         "cat": "Live Events",
@@ -2578,6 +2865,255 @@
     {
         "cat": "Live Events",
         "eventInfo": {
+            "endTime": "2027/01/01 17:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "eventName": "League One",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 15:00:00 +0000",
+            "teamA": "Bromley",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/180/image",
+            "teamB": "Stevenage",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/133/image"
+        },
+        "formats": [
+            "PARAMOUNT+ - AQ",
+            "SKY SPORTS MIX - AQ",
+            "beIN SPORTS - AQ",
+            "CBS SPORTS - AQ",
+            "ME WATCH AQ",
+            "CN SERVER HD",
+            "GHD SPORTS HD",
+            "BeIN Arabic HD"
+        ],
+        "id": 983,
+        "image": "null",
+        "isHot": 0,
+        "position": 206,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "e86f6163bf1362b33411fa5c8fa18a76:ba33ce0d5b3162e780c299167c977fd5",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
+            {
+                "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F149.0.0.0+Safari%2F537.36",
+                "publish": 1,
+                "title": "SKY SPORTS MIX - AQ",
+                "type": 1
+            },
+            {
+                "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+                "publish": 1,
+                "title": "beIN SPORTS - AQ",
+                "type": 1
+            },
+            {
+                "api": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+                "publish": 1,
+                "title": "CBS SPORTS - AQ",
+                "type": 1
+            },
+            {
+                "api": "60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271",
+                "link": "https://hoast-plm.shop/playztv/links.php?id=mewatch2.mpd",
+                "publish": 1,
+                "title": "ME WATCH AQ",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.47/hls/LDDDDA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://superkpra.publicvm.com/my/3/index.m3u8|referer=https://333superkpra.blogspot.com/&origin=https://333superkpra.blogspot.com",
+                "publish": 1,
+                "title": "BeIN Arabic HD",
+                "type": 0
+            }
+        ],
+        "slug": "efl-cup2",
+        "title": "EFL CUP 2"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 17:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "eventName": "League One",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 15:00:00 +0000",
+            "teamA": "Blackpool",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/67/image",
+            "teamB": "Doncaster",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/84/image"
+        },
+        "formats": [
+            "PARAMOUNT+ - AQ",
+            "beIN SPORTS - FHD",
+            "Sky Sports EPL - AQ",
+            "Sky Top Event - AQ",
+            "NOVA SPORTS - AQ",
+            "FANCODE ENG - AQ",
+            "SKY FOOTBALL HD",
+            "PEACOCK TV HD",
+            "BeIN Arabic HD",
+            "GHD SPORTS HD",
+            "CN SERVER HD",
+            "HD SERVER "
+        ],
+        "id": 984,
+        "image": "null",
+        "isHot": 0,
+        "position": 207,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "78070cf742f3c5c702452a6b9058ac20:302eb3c7c5ef445a1e3945c4bbfa956d",
+                "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bgjzbauvth/out/v1/808c000b9fc94d62aec1603685c0e172/cenc.mpd",
+                "publish": 1,
+                "title": "PARAMOUNT+ - AQ",
+                "type": 1
+            },
+            {
+                "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+                "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+                "publish": 1,
+                "title": "beIN SPORTS - FHD",
+                "type": 1
+            },
+            {
+                "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "Sky Sports EPL - AQ",
+                "type": 1
+            },
+            {
+                "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                "publish": 1,
+                "title": "Sky Top Event - AQ",
+                "type": 1
+            },
+            {
+                "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                "link": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+                "publish": 1,
+                "title": "NOVA SPORTS - AQ",
+                "type": 1
+            },
+            {
+                "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+                "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?",
+                "publish": 1,
+                "title": "FANCODE ENG - AQ",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "https://chatgpt.hereisman.net/playlist/62738/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+                "publish": 1,
+                "title": "SKY FOOTBALL HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://chatgpt.hereisman.net/playlist/62736/load-playlist-multi?|Referer=https://gooz.aapmains.net",
+                "publish": 1,
+                "title": "PEACOCK TV HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://superkpra.publicvm.com/my/2/index.m3u8|referer=https://222superkpra.blogspot.com/&origin=https://222superkpra.blogspot.com",
+                "publish": 1,
+                "title": "BeIN Arabic HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.56/hls/LDDDD.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.yefpwmc.app/live/33982309_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+                "publish": 1,
+                "title": "HD SERVER ",
+                "type": 0
+            }
+        ],
+        "slug": "efl-cup3",
+        "title": "EFL CUP 3"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 17:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "eventName": "League One",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 15:00:00 +0000",
+            "teamA": "Leyton Orient",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/83/image",
+            "teamB": "Oxford Utd",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/95/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 985,
+        "image": "null",
+        "isHot": 0,
+        "position": 208,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/gtgtgtgtaaqq.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "efl-cup4",
+        "title": "EFL CUP 4"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
             "endTime": "2027/01/02 17:30:00 +0000",
             "eventCat": "Football",
             "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
@@ -2708,6 +3244,199 @@
         ],
         "slug": "championship2",
         "title": "english-championship2"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 17:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "eventName": "League One",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 15:00:00 +0000",
+            "teamA": "Wigan",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/49/image",
+            "teamB": "Bradford",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/22/image"
+        },
+        "formats": [
+            "GHD SPORTS HD"
+        ],
+        "id": 1008,
+        "image": "null",
+        "isHot": 0,
+        "position": 225,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.50/hls/HYYYAAQQQQQAA.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            }
+        ],
+        "slug": "efl-cup5",
+        "title": "efl-cup5"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 17:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "eventName": "League One",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 15:00:00 +0000",
+            "teamA": "Wycombe",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/62/image",
+            "teamB": "Leicester",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/31/image"
+        },
+        "formats": [
+            "BEIN SPORTS HD",
+            "Arena Sport 8 Serbia",
+            "beIN Sports MENA 5",
+            "Sky Sports+"
+        ],
+        "id": 1009,
+        "image": "null",
+        "isHot": 0,
+        "position": 226,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "https://www.rtmpcdn.com/live/f15d19dd-029b-4b31-b9bb-a2b506a2c0d5.m3u8",
+                "publish": 1,
+                "title": "BEIN SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://thedaddy.pk/watch.php?id=943",
+                "publish": 1,
+                "title": "Arena Sport 8 Serbia",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://thedaddy.pk/watch.php?id=95",
+                "publish": 1,
+                "title": "beIN Sports MENA 5",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://thedaddy.pk/watch.php?id=110",
+                "publish": 1,
+                "title": "Sky Sports+",
+                "type": 0
+            }
+        ],
+        "slug": "efl-cup6",
+        "title": "efl-cup6"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 17:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "eventName": "League One",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2027/01/01 15:00:00 +0000",
+            "teamA": "Reading",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/28/image",
+            "teamB": "MK Dons",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/4/image"
+        },
+        "formats": [
+            "BeIN SPORTS FHD",
+            "FANCODE ENG AQ",
+            "GHD SPORTS SD",
+            "GHD SPORTS HD",
+            "SKY SPORTS + HD",
+            "SKY SPORTS MAIN HD",
+            "Sport TV3 Portugal",
+            "Arena 1 Premium Serbia",
+            "Diema Sport 2 Bulgaria"
+        ],
+        "id": 1010,
+        "image": "null",
+        "isHot": 0,
+        "position": 227,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+                "link": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+                "publish": 1,
+                "title": "BeIN SPORTS FHD",
+                "type": 1
+            },
+            {
+                "api": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835",
+                "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+                "publish": 1,
+                "title": "FANCODE ENG AQ",
+                "type": 1
+            },
+            {
+                "api": "",
+                "link": "https://www.rtmpcdn.com/live/9c6c3e17-c6b6-40ee-9681-62bc1336b057.m3u8",
+                "publish": 1,
+                "title": "GHD SPORTS SD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "http://193.47.62.50/hls/JMMM.m3u8|Referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://streamfree.top/live-externalcdn/chelsea-vs-liverpool1080p/index.m3u8?_t=RE-A_sE6E7G_Gbf9ImR04g&_e=1793244453&_n=fef0dcf87a5c7714|Referer=https://streamfree.top/embed/soccer/chelsea-vs-liverpool1080p&Origin=https://streamfree.top&User-Agent=Mozilla/5.0 (Linux; Android 16; 24117RN76G Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/155.0.8059.46 Mobile Safari/537.36&sec-ch-ua=\"Android WebView\";v=\"155\", \"Chromium\";v=\"155\", \"Not(A:Brand\";v=\"24\"&sec-ch-ua-mobile=?1&Accept=*/*&sec-ch-ua-platform=\"Android\"",
+                "publish": 1,
+                "title": "SKY SPORTS + HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://streamfree.top/live-externalcdn/chelsea-vs-liverpool1080p/index.m3u8?_t=-JoWdh6za_cNA5zLVlmfkw&_e=1793246489&_n=f9e4506ed6aedb6b|Referer=https://streamfree.top/embed/soccer/chelsea-vs-liverpool1080p&Origin=https://streamfree.top&User-Agent=Mozilla/5.0 (Linux; Android 16; 24117RN76G Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/155.0.8059.46 Mobile Safari/537.36&sec-ch-ua=\"Android WebView\";v=\"155\", \"Chromium\";v=\"155\", \"Not(A:Brand\";v=\"24\"&sec-ch-ua-mobile=?1&Accept=*/*&sec-ch-ua-platform=\"Android\"",
+                "publish": 1,
+                "title": "SKY SPORTS MAIN HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://thedaddy.pk/watch.php?id=454",
+                "publish": 1,
+                "title": "Sport TV3 Portugal",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://thedaddy.pk/watch.php?id=134",
+                "publish": 1,
+                "title": "Arena 1 Premium Serbia",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://thedaddy.pk/watch.php?id=466",
+                "publish": 1,
+                "title": "Diema Sport 2 Bulgaria",
+                "type": 0
+            }
+        ],
+        "slug": "efl-cup7",
+        "title": "efl-cup7"
     },
     {
         "cat": "Live Events",
@@ -2986,13 +3715,115 @@
     {
         "cat": "Live Events",
         "eventInfo": {
-            "endTime": "2026/12/31 13:30:53 +0000",
+            "endTime": "2026/12/31 15:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/2305/image/dark",
+            "eventName": "Egypt Cup",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/31 13:00:00 +0000",
+            "teamA": "Zamalek",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/42368/image",
+            "teamB": "El-Sharkia Enppi",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/43564/image"
+        },
+        "formats": [
+            "GHD SPORTS - HD",
+            "CN SERVER HD",
+            "HD SERVER "
+        ],
+        "id": 1034,
+        "image": "null",
+        "isHot": 0,
+        "position": 237,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/F777AAAQAQQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS - HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.gdidnxi.app/live/79665343_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live1080.nyxelledgepipeline.com/live/channel5.m3u8",
+                "publish": 1,
+                "title": "HD SERVER ",
+                "type": 0
+            }
+        ],
+        "slug": "egyptian-premier-league-1",
+        "title": "egyptian premier League 1"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2026/12/31 15:30:00 +0000",
+            "eventCat": "Football",
+            "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/2305/image/dark",
+            "eventName": "Egypt Cup",
+            "eventType": "",
+            "isHot": "0",
+            "startTime": "2026/12/31 13:00:00 +0000",
+            "teamA": "Pyramids",
+            "teamAFlag": "https://img.sofascore.com/api/v1/team/175002/image",
+            "teamB": "National Bank",
+            "teamBFlag": "https://img.sofascore.com/api/v1/team/266626/image"
+        },
+        "formats": [
+            "GHD SPORTS HD",
+            "CN SERVER HD",
+            "HD SERVER "
+        ],
+        "id": 1040,
+        "image": "null",
+        "isHot": 0,
+        "position": 238,
+        "publish": 1,
+        "resolved_streams": [
+            {
+                "api": "",
+                "link": "http://193.47.62.41/hls/F777AAAQAQ.m3u8|origin=http://www.fawanews.sc&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&referer=http://www.fawanews.sc/",
+                "publish": 1,
+                "title": "GHD SPORTS HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live05.gdidnxi.app/live/08552895_tsc.m3u8",
+                "publish": 1,
+                "title": "CN SERVER HD",
+                "type": 0
+            },
+            {
+                "api": "",
+                "link": "https://live1080.nyxelledgepipeline.com/live/channel6.m3u8",
+                "publish": 1,
+                "title": "HD SERVER ",
+                "type": 0
+            }
+        ],
+        "slug": "egyptian-premier-league-2",
+        "title": "egyptian-premier-league-2"
+    },
+    {
+        "cat": "Live Events",
+        "eventInfo": {
+            "endTime": "2027/01/01 13:00:29 +0000",
             "eventCat": "Cricket",
             "eventLogo": "https://1000logos.net/wp-content/uploads/2021/10/Big-Bash-League-Logo.png",
             "eventName": "BIG BASH LEAGUE",
             "eventType": "",
             "isHot": "0",
-            "startTime": "2026/12/31 08:15:48 +0000",
+            "startTime": "2027/01/01 05:00:21 +0000",
             "teamA": "BBL",
             "teamAFlag": "https://upload.wikimedia.org/wikipedia/en/c/c0/Big_Bash_League_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
             "teamB": "BBL",
